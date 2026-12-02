@@ -1,0 +1,118 @@
+{
+  "type": "object",
+  "properties": {
+    "category": {
+      "enum": [
+        "ARITHMETIC",
+        "UNIT_CONVERSION",
+        "NONE",
+        "UNKNOWN"
+      ]
+    },
+    "step_index": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 0
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "confidence": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "verification_status": {
+      "enum": [
+        "VERIFIED",
+        "UNVERIFIED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    }
+  },
+  "required": [
+    "category",
+    "step_index",
+    "confidence",
+    "verification_status",
+    "version"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "detector_output",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "enum": [
+              "ARITHMETIC",
+              "UNIT_CONVERSION"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "step_index": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "verification_status": {
+            "const": "VERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "NONE"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "step_index": {
+            "type": "null"
+          },
+          "verification_status": {
+            "const": "VERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "UNKNOWN"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "verification_status": {
+            "const": "UNVERIFIED"
+          }
+        }
+      }
+    }
+  ]
+}

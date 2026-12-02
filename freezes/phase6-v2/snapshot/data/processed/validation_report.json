@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "development": 100,
+    "test": 200
+  },
+  "disjoint_splits": true,
+  "required_fields_valid": true,
+  "total_cases": 300,
+  "unique_ids": 300,
+  "unique_questions": true,
+  "valid": true
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "seed": 42,
+  "development_count": 100,
+  "test_count": 200,
+  "source_revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+  "source_sha256": {
+    "train": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+    "test": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14"
+  }
+}

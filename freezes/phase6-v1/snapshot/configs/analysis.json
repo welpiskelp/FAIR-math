@@ -1,0 +1,31 @@
+{
+  "version": "analysis-v1",
+  "primary_unit": "One experiment/problem/corruption run; E1 once per unique eligible problem",
+  "accuracy": "Number of exact numeric matches divided by all planned runs; failed and unparseable runs are not correct",
+  "numeric_comparison": "Exact rational equality after conservative final-answer extraction; no tolerance or gold-informed parsing",
+  "answer_selection": "Last explicit answer marker, otherwise last balanced boxed answer, otherwise a single-line numeric answer; never extract arbitrary intermediate numbers",
+  "unparseable": "Retain raw response, null extracted_answer and correctness, count as not correct; no repair calls",
+  "transport_failure": "Retain call and partial response if available; usage unknown when absent; no automatic retries; resolve execution failures before final analysis",
+  "truncation": "Non-stop responses are failed and not scored even when they contain a number",
+  "groups": [
+    "overall",
+    "ARITHMETIC",
+    "UNIT_CONVERSION"
+  ],
+  "recovery_rate": "For each E3-E6, correct answers among matched E2 non-correct cases divided by number of matched E2 non-correct cases; null if denominator zero",
+  "oracle_gap": "E6 accuracy minus E5 accuracy on identical corruption IDs",
+  "paired_comparison": "Use identical corruption IDs for E2-E6, and E1 for the corresponding unique problem IDs",
+  "cost": "All attempted model calls; sum reported input/output tokens; any unknown component makes aggregate unknown",
+  "latency": "Model wall time plus measured symbolic detector and policy time; excludes filesystem and orchestration overhead",
+  "detector": "Per-type precision, recall and localization; UNKNOWN is abstention and a miss for injected errors; report clean-control false positives separately",
+  "policy": "recovery-v1; confidence threshold 0.8; VERIFIED with null confidence accepted; arithmetic correct, units restart, NONE continue, uncertainty restart",
+  "continuation": "E2 retains corrupted intermediate results by instruction; spontaneous model correction is an outcome, not a reason to change labels or replace the answer",
+  "selection": "All eligible held-out corruptions in Phase 7, sorted by corruption ID; no outcome-based exclusions or best-of retries",
+  "limitations": [
+    "Only two development and three held-out unit-conversion variants",
+    "Shared symbolic primitives constrain detector generalization",
+    "Development prompt tuning is not held-out evidence",
+    "Temperature zero and pinned model do not guarantee bitwise deterministic generation"
+  ],
+  "held_out_policy": "No held-out inference until after the freeze; Phase 7 must verify the freeze and record its manifest digest before execution"
+}

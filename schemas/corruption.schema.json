@@ -1,0 +1,234 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "generator_version": {
+      "const": "single-step-v1"
+    },
+    "problem_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "split": {
+      "enum": [
+        "development",
+        "test"
+      ]
+    },
+    "corruption_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "error_type": {
+      "enum": [
+        "ARITHMETIC",
+        "UNIT_CONVERSION"
+      ]
+    },
+    "step_index": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "original_step": {
+      "type": "string",
+      "minLength": 1
+    },
+    "corrupted_step": {
+      "type": "string",
+      "minLength": 1
+    },
+    "original_prefix": {
+      "type": "string",
+      "minLength": 1
+    },
+    "corrupted_prefix": {
+      "type": "string",
+      "minLength": 1
+    },
+    "eligible": {
+      "const": true
+    },
+    "validated": {
+      "const": true
+    },
+    "evidence": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "expression": {
+              "type": "string",
+              "minLength": 1
+            },
+            "correct_result": {
+              "type": "string",
+              "minLength": 1
+            },
+            "wrong_result": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "expression",
+            "correct_result",
+            "wrong_result"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "source_unit": {
+              "type": "string",
+              "minLength": 1
+            },
+            "target_unit": {
+              "type": "string",
+              "minLength": 1
+            },
+            "amount": {
+              "type": "string",
+              "minLength": 1
+            },
+            "correct_factor": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "wrong_factor": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "operation": {
+              "enum": [
+                "*",
+                "/"
+              ]
+            },
+            "wrong_result": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "source_unit",
+            "target_unit",
+            "amount",
+            "correct_factor",
+            "wrong_factor",
+            "operation",
+            "wrong_result"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "generator_version",
+    "problem_id",
+    "split",
+    "corruption_id",
+    "error_type",
+    "step_index",
+    "original_step",
+    "corrupted_step",
+    "original_prefix",
+    "corrupted_prefix",
+    "eligible",
+    "validated",
+    "evidence"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "error_type": {
+            "const": "ARITHMETIC"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence": {
+            "type": "object",
+            "properties": {
+              "expression": {
+                "type": "string",
+                "minLength": 1
+              },
+              "correct_result": {
+                "type": "string",
+                "minLength": 1
+              },
+              "wrong_result": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "expression",
+              "correct_result",
+              "wrong_result"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "evidence": {
+            "type": "object",
+            "properties": {
+              "source_unit": {
+                "type": "string",
+                "minLength": 1
+              },
+              "target_unit": {
+                "type": "string",
+                "minLength": 1
+              },
+              "amount": {
+                "type": "string",
+                "minLength": 1
+              },
+              "correct_factor": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "wrong_factor": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "operation": {
+                "enum": [
+                  "*",
+                  "/"
+                ]
+              },
+              "wrong_result": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "source_unit",
+              "target_unit",
+              "amount",
+              "correct_factor",
+              "wrong_factor",
+              "operation",
+              "wrong_result"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  ]
+}

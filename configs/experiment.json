@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "fair-math-development-v1",
+  "dataset_manifest": "data/processed/split_manifest.json",
+  "dataset_manifest_sha256": "efc05997294649f16588eedbaed11dca262c9662b6c044472918cfcfb2ad7274",
+  "split": "development",
+  "experiments": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "model": null,
+  "prompt_version": null,
+  "detector_version": null,
+  "policy_version": null,
+  "frozen": false
+}

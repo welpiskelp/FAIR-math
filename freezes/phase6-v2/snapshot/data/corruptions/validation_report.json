@@ -1,0 +1,80 @@
+{
+  "all_generated_records_validated": true,
+  "artifact_sha256": {
+    "corruptions.jsonl": "8e207b199587bf5d4fa0fc0c82f9ad7da3e21289cdbdd8528e8a288298363756",
+    "development.jsonl": "8ae14f9e29b43e50ff74602c5df871a42298f7b177728d2a22c0193d9e973af1",
+    "eligibility.jsonl": "8bd02f3248ace9779fea56a705d30bfd5972329110348732bc98fa59f3d0bfd9",
+    "test.jsonl": "c69d06a4565827e0cdd73288c43d5a5c51aebe89f082e146a4e5780d7cf903b9"
+  },
+  "counts": {
+    "development": {
+      "ARITHMETIC": {
+        "considered": 100,
+        "eligible": 77,
+        "excluded": 23,
+        "exclusion_reasons": {
+          "no_verified_candidate": 23
+        }
+      },
+      "UNIT_CONVERSION": {
+        "considered": 100,
+        "eligible": 2,
+        "excluded": 98,
+        "exclusion_reasons": {
+          "no_verified_candidate": 98
+        }
+      }
+    },
+    "overall": {
+      "ARITHMETIC": {
+        "considered": 300,
+        "eligible": 229,
+        "excluded": 71,
+        "exclusion_reasons": {
+          "no_verified_candidate": 71
+        }
+      },
+      "UNIT_CONVERSION": {
+        "considered": 300,
+        "eligible": 5,
+        "excluded": 295,
+        "exclusion_reasons": {
+          "no_verified_candidate": 295
+        }
+      }
+    },
+    "test": {
+      "ARITHMETIC": {
+        "considered": 200,
+        "eligible": 152,
+        "excluded": 48,
+        "exclusion_reasons": {
+          "no_verified_candidate": 48
+        }
+      },
+      "UNIT_CONVERSION": {
+        "considered": 200,
+        "eligible": 3,
+        "excluded": 197,
+        "exclusion_reasons": {
+          "no_verified_candidate": 197
+        }
+      }
+    }
+  },
+  "dataset_manifest_sha256": "efc05997294649f16588eedbaed11dca262c9662b6c044472918cfcfb2ad7274",
+  "dataset_sha256": "1408bb637bea9a1324ee63c9a3010a8ce33fd9220c74e1dc78117aafbec35c39",
+  "generator_version": "single-step-v1",
+  "limitations": [
+    "Unannotated or rounded prefix steps are excluded",
+    "Final reasoning lines are never corrupted",
+    "Only explicit same-step quantity and unit conversions are eligible",
+    "One problem may yield one variant of each error type"
+  ],
+  "schema_version": "1.0",
+  "selection": "First eligible intermediate line per problem and error type; deterministic; no model calls",
+  "total_corruptions": 234,
+  "total_source_cases": 300,
+  "unique_eligible_problems": 234,
+  "validation_scope": "Exact annotated arithmetic and explicit supported unit factors; reference semantics are trusted, not formally proved"
+}

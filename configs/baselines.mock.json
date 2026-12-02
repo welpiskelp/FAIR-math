@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "fair-math-phase3-mock-smoke",
+  "dataset_manifest": "data/processed/split_manifest.json",
+  "dataset_manifest_sha256": "efc05997294649f16588eedbaed11dca262c9662b6c044472918cfcfb2ad7274",
+  "split": "development",
+  "experiments": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+  ],
+  "model": {
+    "provider": "mock",
+    "model_id": "mock-v1",
+    "settings": {
+      "temperature": 0,
+      "top_p": 1,
+      "max_output_tokens": 1024,
+      "seed": 42
+    }
+  },
+  "prompt_version": "baselines-v1",
+  "detector_version": null,
+  "policy_version": null,
+  "frozen": false,
+  "corruption_report": "data/corruptions/validation_report.json",
+  "corruption_report_sha256": "e9b9ff996098a2dc9ba669d97757c05da90c3a14cea008f81ed457cdb1548cb9"
+}
