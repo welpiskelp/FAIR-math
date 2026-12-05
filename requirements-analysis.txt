@@ -1,0 +1,2 @@
+# Additive reporting dependency; the frozen inference requirements are unchanged.
+matplotlib==3.11.2

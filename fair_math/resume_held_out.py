@@ -38,9 +38,12 @@ def read_source(source, config, plan):
     return records, calls, manifest, {name: digest(data) for name, data in raw.items()}
 
 
-def continue_batch(source, output, config):
+def continue_batch(source, output, config, through='E6'):
+    if through not in ('E1', 'E2', 'E3', 'E4', 'E5', 'E6'):
+        raise ValueError('Unknown stopping experiment')
     cases, corruptions = run_held_out.load_inputs(config)
     plan = run_held_out.plan_runs(corruptions)
+    selected_plan = [item for item in plan if item[0] <= through]
     records, calls, manifest, hashes = read_source(source, config, plan)
     # Verify the installed model/server before creating output or making any calls.
     provider = make_provider(config)
@@ -50,6 +53,7 @@ def continue_batch(source, output, config):
     (output / 'continuation.json').write_bytes(json_bytes({
         'source_directory': str(source.resolve()), 'source_sha256': hashes,
         'inherited_runs': len(records), 'inherited_calls': len(calls),
+        'through_experiment': through, 'selected_planned_runs': len(selected_plan),
         'continuation_runner_sha256': digest(Path(__file__).read_bytes()),
         'accounting': 'Cumulative logs; inherited calls are copied, not executed again.'}))
     completed = {run_held_out.key(r) for r in records}
@@ -66,6 +70,8 @@ def continue_batch(source, output, config):
 
         try:
             for e, p, c in plan:
+                if e > through:
+                    continue
                 if (e, p, c['corruption_id'] if c else None) in completed:
                     continue
                 record = run_held_out.run_case(provider, config, cases[p], e, c, sink)
@@ -76,6 +82,11 @@ def continue_batch(source, output, config):
         finally:
             report = run_held_out.audit(plan, records, calls)
             (output / 'coverage.json').write_bytes(json_bytes(report))
+            selected_records = [r for r in records if r['experiment'] <= through]
+            selected_calls = [c for r in selected_records for c in r['model_calls']]
+            scope_report = run_held_out.audit(selected_plan, selected_records, selected_calls)
+            (output / 'scope_coverage.json').write_bytes(json_bytes(scope_report))
+            report['scope_coverage_complete'] = scope_report['coverage_complete']
     return report
 
 
@@ -83,10 +94,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-dir', type=Path, default=ROOT / 'runs/phase7-held-out')
     parser.add_argument('--output-dir', type=Path, required=True)
+    parser.add_argument('--through', choices=['E1', 'E2', 'E3', 'E4', 'E5', 'E6'], default='E6',
+                        help='Stop after this strategy; keep the full frozen plan in coverage.json')
     args = parser.parse_args()
     config = json.loads((ROOT / 'configs/experiment.frozen.json').read_text(encoding='utf-8'))
-    report = continue_batch(args.source_dir, args.output_dir, config)
-    if not all(report[k] for k in ('coverage_complete', 'call_integrity', 'all_runs_completed', 'usage_complete')):
+    report = continue_batch(args.source_dir, args.output_dir, config, through=args.through)
+    if not all(report[k] for k in ('scope_coverage_complete', 'call_integrity', 'all_runs_completed', 'usage_complete')):
         raise SystemExit(1)
 
 

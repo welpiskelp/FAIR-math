@@ -233,7 +233,17 @@ Full review details and the new manifest reference are in `reports/phase6-review
 
 ## Phase 7: held-out execution
 
-**Current status (2026-12-01): blocked at 18/930 runs.** A fresh audit confirms 912 missing runs, no duplicates or unexpected runs, and matching raw/nested call logs. `runs/phase7-held-out/coverage.json` now records this partial coverage. Frozen files and the Qwen3 digest match, but the running Ollama server is 0.40.19 instead of the frozen 0.40.17. Preflight correctly refuses inference. Restore the frozen server version before continuing; changing the freeze after test execution would change the experimental protocol.
+**Completed with accounting limitations (2026-12-04):** All 930 planned E1-E6 results (155 per strategy; 152 arithmetic and three unit-conversion cases per strategy) are saved in `runs/phase7-held-out-final-v2`. There are no missing, duplicate, or unexpected planned records. The full prompt, detector, policy, score, raw-call, and provenance audit passes; all 76 tests pass, and frozen preflight still verifies Ollama 0.40.17 and the Qwen3 digest. All inherited records remain unchanged. Four failed results (two token-limit truncations and two GPU-memory HTTP failures) and seven unparseable responses are retained without replacement and count as not correct. Two additional interrupted requests are documented separately from server evidence, giving 932 identified attempts. Complete token and latency totals across all attempts are unknown; known usage subtotals must not be presented as full cost. See `reports/phase7-completion-audit.json`, `reports/phase7-completion-status.json`, `reports/phase7-failure-review.json`, and `reports/phase7-interruption-review.json`. No frozen prompts, settings, detector, policy, or scoring definitions were retuned. Phase 8 is complete; see its report below.
+
+The full audit now reconstructs E5 detector evidence and E6 category-only oracle evidence, replays their policy actions, rebuilds all prompts, and verifies saved scores and accounting:
+
+```powershell
+.\.venv\Scripts\python -m fair_math.audit_held_out --run-dir runs/phase7-held-out-final-v2 --output reports/phase7-completion-audit.json
+```
+
+Analyze only the final cumulative batch. Its inherited records must not be counted again from `phase7-held-out-final`, `phase7-held-out-complete`, `phase7-first-half`, or `phase7-held-out`. Keep unparseable responses and token-limit truncations as recorded, counting both as not correct without retries. One inherited E3 call has a recorded wall latency of 24,428.213 seconds; its cause is not established by the logs, and it remains included under the frozen latency definition.
+
+**Historical status (2026-12-01): blocked at 18/930 runs.** A fresh audit confirms 912 missing runs, no duplicates or unexpected runs, and matching raw/nested call logs. `runs/phase7-held-out/coverage.json` now records this partial coverage. Frozen files and the Qwen3 digest match, but the running Ollama server is 0.40.19 instead of the frozen 0.40.17. Preflight correctly refuses inference. Restore the frozen server version before continuing; changing the freeze after test execution would change the experimental protocol.
 
 The original `.venv` also references an inaccessible Miniconda Python. Offline auditing and all 70 tests passed using the available Python 3.11.2 with jsonschema 4.23.0; this does not verify the pinned dependency environment (`jsonschema==4.26.0`). A replacement environment could be created, but dependency installation was blocked by network permissions. See `reports/phase7-readiness-2026-12-01.json` for the exact identities and blockers.
 
@@ -256,3 +266,24 @@ Run the unchanged canonical design on all eligible held-out cases:
 The additive runner verifies the Phase 6 freeze and installed model before creating output. It plans 930 calls: E1 once per 155 unique eligible problems and E2–E6 over all 155 corruptions (152 arithmetic, three unit conversion). The frozen configuration retains its development provenance; actual run records and the batch manifest explicitly identify the test split. No frozen source files or settings are modified.
 
 Outputs go to a new `runs/phase7-held-out` directory: the source configuration, a manifest binding the freeze and runner checksums to the complete plan, durable raw calls and run records, and `coverage.json`. Coverage lists missing and unexpected keys, duplicate runs, call-log reconciliation, failures, unparseable answers, and separate type groups with matching E1 controls. Failures are retained without retries. Existing output directories are rejected. An interrupted batch retains completed logs and writes a partial coverage report on normal Python interruption; abrupt process termination may prevent that final report. Completion requires reviewing coverage and failures; implementation/preflight alone does not establish the Phase 7 experimental exit criterion.
+
+
+## Phase 8: final held-out analysis
+
+**Completed (2026-12-04):** Reproducible offline analysis, overall/per-type accuracy and matched recovery rates, detector precision/recall/localization and clean controls, paired E5 comparisons, cost tables, PNG/SVG figures, and final HTML report are in `reports/phase8-final-v2/`. All 79 tests pass; generated artifacts reproduce byte-for-byte. E5 accuracy is 60.65%, versus E2 33.55%, E3 63.23%, E4 75.48%, and E6 61.29%; the oracle gap is 0.65 percentage points with identical actions/prompts. Detector binary precision is 97.48%, recall 100%; four clean-control false positives and 23 abstentions remain explicit. Missing total costs are reported as unknown, with known subtotals separate. No new LLM inference, retuning, exclusion, or repair calls were performed. See `reports/phase8-verification.json`.
+
+Open [the final report](reports/phase8-final-v2/report.html). Machine-readable metrics, paired comparisons, failure records, detector diagnostics, source hashes, and figure exports are beside it. The reported advantage of E5 over E2 does not extend to E3/E4; complete cost superiority cannot be established.
+
+Install the additive reporting dependency and reproduce into a new directory:
+
+```powershell
+.\.venv\Scripts\python -m pip install -r requirements-analysis.txt
+.\.venv\Scripts\python -m fair_math.report_held_out --output-dir reports/phase8-new-reproduction
+```
+
+The frozen inference requirements remain unchanged. No Ollama server or model generation is needed for analysis. Use only the final cumulative Phase 7 batch, including its interruption and failure-review ledgers.
+
+
+## Final acceptance review
+
+Five checklist items pass; two remain qualified by the known client-record and usage gaps. All 79 tests match the current sources, the frozen design verifies, and Phase 8 artifacts reproduce byte-for-byte. This review does not certify unconditional FR-03/FR-09 recording compliance. See [the checklist](projectplan.md#final-acceptance-checklist) and [machine-readable evidence](reports/final-acceptance.json).
