@@ -1,0 +1,56 @@
+srv        update:    - prompt 000002180E5AE440:     582 tokens, checkpoints:  0,    63.664 MiB
+srv        update:    - prompt 000002180E5AEA80:     395 tokens, checkpoints:  0,    43.208 MiB
+srv        update:    - prompt 000002180E5AE3A0:     694 tokens, checkpoints:  0,    75.915 MiB
+srv        update:    - prompt 000002180E5AE6C0:     402 tokens, checkpoints:  0,    43.974 MiB
+srv        update:    - prompt 000002180E5AE760:     546 tokens, checkpoints:  0,    59.726 MiB
+srv        update:    - prompt 000002180E5AEDA0:     374 tokens, checkpoints:  0,    40.911 MiB
+srv        update:    - prompt 000002180E5AEEE0:     465 tokens, checkpoints:  0,    50.865 MiB
+srv        update:    - prompt 000002180E5AEB20:     513 tokens, checkpoints:  0,    56.116 MiB
+srv        update:    - prompt 000002180E5AE9E0:     576 tokens, checkpoints:  0,    63.007 MiB
+srv        update:    - prompt 000002180E5AE8A0:     669 tokens, checkpoints:  0,    73.180 MiB
+srv        update:    - prompt 000002180E56B880:     610 tokens, checkpoints:  0,    66.726 MiB
+srv        update:    - prompt 000002180E5A88B0:     472 tokens, checkpoints:  0,    51.631 MiB
+srv        update:    - prompt 000002180E5A84F0:     483 tokens, checkpoints:  0,    52.834 MiB
+srv        update:    - prompt 000002180E5A86D0:     507 tokens, checkpoints:  0,    55.460 MiB
+srv        update:    - prompt 000002180E5A8590:     476 tokens, checkpoints:  0,    52.069 MiB
+srv        update:    - prompt 000002180E5273F0:     465 tokens, checkpoints:  0,    50.865 MiB
+srv        update:    - prompt 000002180E527350:     506 tokens, checkpoints:  0,    55.350 MiB
+srv        update:    - prompt 000002180E527530:     361 tokens, checkpoints:  0,    39.489 MiB
+srv        update:    - prompt 000002180E5277B0:     456 tokens, checkpoints:  0,    49.881 MiB
+srv        update:    - prompt 000002180E527710:     446 tokens, checkpoints:  0,    48.787 MiB
+srv        update:    - prompt 000002180E527490:     360 tokens, checkpoints:  0,    39.380 MiB
+srv        update:    - prompt 000002180E5275D0:     529 tokens, checkpoints:  0,    57.866 MiB
+srv        update:    - prompt 000002180E527670:     411 tokens, checkpoints:  0,    44.958 MiB
+srv  get_availabl: prompt cache update took 379.31 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> ?top-p -> ?min-p -> ?xtc -> temp-ext -> greedy 
+slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 20, top_p = 1.000, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+slot launch_slot_: id  0 | task 18324 | processing task, is_child = 0
+slot   operator(): id  0 | task 18324 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 287
+slot   operator(): id  0 | task 18324 | cached n_tokens = 114, memory_seq_rm [114, end)
+slot init_sampler: id  0 | task 18324 | init sampler, took 0.25 ms, tokens: text = 287, total = 287
+ggml_cuda_compute_forward: MUL_MAT failed
+CUDA error: out of memory
+  current device: 0, in function ggml_cuda_compute_forward at C:\a\ollama\ollama\build\llama-server-cuda_v13\_deps\llama_cpp-src\ggml\src\ggml-cuda\ggml-cuda.cu:2990
+C:\a\ollama\ollama\build\llama-server-cuda_v13\_deps\llama_cpp-src\ggml\src\ggml-cuda\ggml-cuda.cu:112: CUDA error
+  err
+time=2026-12-04T13:46:24.885+05:30 level=WARN source=sched.go:1702 msg="runtime OOM detected; expiring loaded models to clear memory before next request" model=C:\Users\HP\.ollama\models\blobs\sha256-3d0b790534fe4b79525fc3692950408dca41171676ed7e21db57af5c65ef6ab6 error="an error was encountered while running the model: CUDA error: out of memory\nCUDA error"
+[GIN] 2026/12/04 - 13:46:24 | 500 |   20.72s |       127.0.0.1 | POST     "/api/chat"
+time=2026-12-04T13:46:25.024+05:30 level=ERROR source=llama_server.go:1122 msg="llama-server terminated" error="exit status 0xc0000409" exit.code=3221226505 exit.hex=0xc0000409 exit.ntstatus="The system detected an overrun of a stack-based buffer in this application. This overrun could potentially allow a malicious user to gain control of this application."
+time=2026-12-04T13:46:28.163+05:30 level=WARN source=runner.go:584 msg="llama-server GPU discovery watchdog timed out" OLLAMA_LIBRARY_PATH="[C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\cuda_v13]" extra_envs=map[CUDA_VISIBLE_DEVICES:0] error="context deadline exceeded"
+time=2026-12-04T13:46:28.165+05:30 level=INFO source=runner.go:522 msg="failure during llama-server GPU discovery" OLLAMA_LIBRARY_PATH="[C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\cuda_v13]" extra_envs=map[CUDA_VISIBLE_DEVICES:0] error="context deadline exceeded" detail=""
+time=2026-12-04T13:46:28.166+05:30 level=WARN source=runner.go:364 msg="unable to refresh free memory, using old values"
+time=2026-12-04T13:46:28.174+05:30 level=WARN source=llama_server.go:130 msg="llama-server discovery: timed out waiting for server startup" error="context deadline exceeded" libDirs="[C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\cuda_v13]" lines_captured=1
+time=2026-12-04T13:46:29.912+05:30 level=WARN source=runner.go:584 msg="llama-server GPU discovery watchdog timed out" OLLAMA_LIBRARY_PATH="[C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\cuda_v13]" extra_envs=map[CUDA_VISIBLE_DEVICES:0] error="context deadline exceeded"
+time=2026-12-04T13:46:29.912+05:30 level=INFO source=runner.go:522 msg="failure during llama-server GPU discovery" OLLAMA_LIBRARY_PATH="[C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\cuda_v13]" extra_envs=map[CUDA_VISIBLE_DEVICES:0] error="context deadline exceeded" detail=""
+time=2026-12-04T13:46:29.912+05:30 level=WARN source=runner.go:364 msg="unable to refresh free memory, using old values"
+time=2026-12-04T13:46:29.916+05:30 level=WARN source=llama_server.go:130 msg="llama-server discovery: timed out waiting for server startup" error="context deadline exceeded" libDirs="[C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\cuda_v13]" lines_captured=2
+time=2026-12-04T13:46:32.307+05:30 level=WARN source=runner.go:584 msg="llama-server GPU discovery watchdog timed out" OLLAMA_LIBRARY_PATH="[C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\cuda_v13]" extra_envs=map[CUDA_VISIBLE_DEVICES:0] error="context deadline exceeded"
+time=2026-12-04T13:46:32.307+05:30 level=INFO source=runner.go:522 msg="failure during llama-server GPU discovery" OLLAMA_LIBRARY_PATH="[C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\cuda_v13]" extra_envs=map[CUDA_VISIBLE_DEVICES:0] error="context deadline exceeded" detail=""
+time=2026-12-04T13:46:32.307+05:30 level=WARN source=runner.go:364 msg="unable to refresh free memory, using old values"
+time=2026-12-04T13:46:32.528+05:30 level=INFO source=sched.go:1180 msg="disabling mmap for llama-server load by default" model=C:\Users\HP\.ollama\models\blobs\sha256-3d0b790534fe4b79525fc3692950408dca41171676ed7e21db57af5c65ef6ab6 reason=windows_cuda
+time=2026-12-04T13:46:32.529+05:30 level=INFO source=server.go:108 msg="using llama-server for model" model=C:\Users\HP\.ollama\models\blobs\sha256-3d0b790534fe4b79525fc3692950408dca41171676ed7e21db57af5c65ef6ab6
+time=2026-12-04T13:46:32.543+05:30 level=INFO source=llama_server.go:494 msg="starting llama-server" cmd="C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model C:\\Users\\HP\\.ollama\\models\\blobs\\sha256-3d0b790534fe4b79525fc3692950408dca41171676ed7e21db57af5c65ef6ab6 --port 54253 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4"

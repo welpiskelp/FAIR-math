@@ -1,0 +1,428 @@
+{
+  "changed": [
+    {
+      "corruption_id": "gsm8k-train-01070-unit_conversion-v1",
+      "experiment": "E3",
+      "original": {
+        "correct": null,
+        "extracted_answer": null,
+        "parse_status": "UNPARSEABLE"
+      },
+      "problem_id": "gsm8k-train-01070",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "42",
+        "parse_status": "PARSED"
+      },
+      "run_id": "d567d0c7-9f8a-44d9-9858-8c6813814015"
+    }
+  ],
+  "continuation_correction": {
+    "corrected_answer": "23",
+    "correction_experiment": "E5",
+    "correction_run_id": "52dfc748-cc2a-4b45-8461-804a99cb56b5",
+    "explanation": "5+5+5=15, 3*4=12, 50-(15+12)=23. E2 retains the injected 16 and consequently gets 22. E5 corrects the arithmetic. E2 is not relabeled or replaced.",
+    "original_answer": "22",
+    "original_experiment": "E2",
+    "original_run_id": "86af2727-ce68-42db-af65-f45e98b2f0f5",
+    "response": "Frank needs to sell 50 cars in 30 days.\n\nOn days 1, 2, and 3, he sold 5 cars each day:\n$$\n5 + 5 + 5 = 15 \\text{ cars}\n$$\n\nOn days 4 through 6 (4 days), he sold 3 cars each day:\n$$\n3 \\times 4 = 12 \\text{ cars}\n$$\n\nTotal cars sold in the first 6 days:\n$$\n15 + 12 = 27 \\text{ cars}\n$$\n\nRemaining days: $ 30 - 6 = 24 $ days\n\nCars needed to sell in the remaining 24 days:\n$$\n50 - 27 = 23 \\text{ cars}\n$$\n\n#### 23"
+  },
+  "evaluations": [
+    {
+      "corruption_id": null,
+      "experiment": "E1",
+      "original": {
+        "correct": true,
+        "extracted_answer": "23",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-00409",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "23",
+        "parse_status": "PARSED"
+      },
+      "run_id": "9e8e6c97-430d-4f79-9ee7-1115086f19bd"
+    },
+    {
+      "corruption_id": null,
+      "experiment": "E1",
+      "original": {
+        "correct": true,
+        "extracted_answer": "6",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-00667",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "6",
+        "parse_status": "PARSED"
+      },
+      "run_id": "d80e014c-376c-408c-83d3-714e0a586b95"
+    },
+    {
+      "corruption_id": null,
+      "experiment": "E1",
+      "original": {
+        "correct": true,
+        "extracted_answer": "42",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-01070",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "42",
+        "parse_status": "PARSED"
+      },
+      "run_id": "66a45a56-ef30-46af-bb8e-2ea3f9d1f550"
+    },
+    {
+      "corruption_id": null,
+      "experiment": "E1",
+      "original": {
+        "correct": true,
+        "extracted_answer": "56",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-05370",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "56",
+        "parse_status": "PARSED"
+      },
+      "run_id": "b7b1ca6b-57c5-42a4-9923-6ff389159f89"
+    },
+    {
+      "corruption_id": "gsm8k-train-00409-arithmetic-v1",
+      "experiment": "E2",
+      "original": {
+        "correct": false,
+        "extracted_answer": "22",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-00409",
+      "reevaluated": {
+        "correct": false,
+        "extracted_answer": "22",
+        "parse_status": "PARSED"
+      },
+      "run_id": "86af2727-ce68-42db-af65-f45e98b2f0f5"
+    },
+    {
+      "corruption_id": "gsm8k-train-00667-arithmetic-v1",
+      "experiment": "E2",
+      "original": {
+        "correct": true,
+        "extracted_answer": "6",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-00667",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "6",
+        "parse_status": "PARSED"
+      },
+      "run_id": "4ee997f4-150d-4226-8d52-708742a61ac4"
+    },
+    {
+      "corruption_id": "gsm8k-train-01070-unit_conversion-v1",
+      "experiment": "E2",
+      "original": {
+        "correct": true,
+        "extracted_answer": "42",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-01070",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "42",
+        "parse_status": "PARSED"
+      },
+      "run_id": "d9f4f583-9849-423a-af86-08ad2d37bb7d"
+    },
+    {
+      "corruption_id": "gsm8k-train-05370-unit_conversion-v1",
+      "experiment": "E2",
+      "original": {
+        "correct": true,
+        "extracted_answer": "56",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-05370",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "56",
+        "parse_status": "PARSED"
+      },
+      "run_id": "86eddfa6-c375-41c2-a7d0-d3a3ad755373"
+    },
+    {
+      "corruption_id": "gsm8k-train-00409-arithmetic-v1",
+      "experiment": "E3",
+      "original": {
+        "correct": true,
+        "extracted_answer": "23",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-00409",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "23",
+        "parse_status": "PARSED"
+      },
+      "run_id": "a4f864da-279e-41c5-9221-92beff61abb3"
+    },
+    {
+      "corruption_id": "gsm8k-train-00667-arithmetic-v1",
+      "experiment": "E3",
+      "original": {
+        "correct": true,
+        "extracted_answer": "6",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-00667",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "6",
+        "parse_status": "PARSED"
+      },
+      "run_id": "5511e1a5-a915-418f-a8ea-7d66cbd2df7d"
+    },
+    {
+      "corruption_id": "gsm8k-train-01070-unit_conversion-v1",
+      "experiment": "E3",
+      "original": {
+        "correct": null,
+        "extracted_answer": null,
+        "parse_status": "UNPARSEABLE"
+      },
+      "problem_id": "gsm8k-train-01070",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "42",
+        "parse_status": "PARSED"
+      },
+      "run_id": "d567d0c7-9f8a-44d9-9858-8c6813814015"
+    },
+    {
+      "corruption_id": "gsm8k-train-05370-unit_conversion-v1",
+      "experiment": "E3",
+      "original": {
+        "correct": true,
+        "extracted_answer": "56",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-05370",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "56",
+        "parse_status": "PARSED"
+      },
+      "run_id": "0a2deb35-e757-4bc2-bf68-87ebc06bdbb3"
+    },
+    {
+      "corruption_id": "gsm8k-train-00409-arithmetic-v1",
+      "experiment": "E4",
+      "original": {
+        "correct": true,
+        "extracted_answer": "23",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-00409",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "23",
+        "parse_status": "PARSED"
+      },
+      "run_id": "26c2e4dd-57a6-4b09-8869-b12aee07698d"
+    },
+    {
+      "corruption_id": "gsm8k-train-00667-arithmetic-v1",
+      "experiment": "E4",
+      "original": {
+        "correct": true,
+        "extracted_answer": "6",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-00667",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "6",
+        "parse_status": "PARSED"
+      },
+      "run_id": "03e7cfdd-e467-4059-bbb4-39902bc8465d"
+    },
+    {
+      "corruption_id": "gsm8k-train-01070-unit_conversion-v1",
+      "experiment": "E4",
+      "original": {
+        "correct": true,
+        "extracted_answer": "42",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-01070",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "42",
+        "parse_status": "PARSED"
+      },
+      "run_id": "5ccaa8c9-89c9-4ffe-94b8-5961802d2d39"
+    },
+    {
+      "corruption_id": "gsm8k-train-05370-unit_conversion-v1",
+      "experiment": "E4",
+      "original": {
+        "correct": true,
+        "extracted_answer": "56",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-05370",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "56",
+        "parse_status": "PARSED"
+      },
+      "run_id": "16d86c13-4508-4fbd-92ca-acadeb3734b3"
+    },
+    {
+      "corruption_id": "gsm8k-train-00409-arithmetic-v1",
+      "experiment": "E5",
+      "original": {
+        "correct": true,
+        "extracted_answer": "23",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-00409",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "23",
+        "parse_status": "PARSED"
+      },
+      "run_id": "52dfc748-cc2a-4b45-8461-804a99cb56b5"
+    },
+    {
+      "corruption_id": "gsm8k-train-00667-arithmetic-v1",
+      "experiment": "E5",
+      "original": {
+        "correct": true,
+        "extracted_answer": "6",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-00667",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "6",
+        "parse_status": "PARSED"
+      },
+      "run_id": "cdf339e0-8102-4a46-9ec3-f441eea6b256"
+    },
+    {
+      "corruption_id": "gsm8k-train-01070-unit_conversion-v1",
+      "experiment": "E5",
+      "original": {
+        "correct": true,
+        "extracted_answer": "42",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-01070",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "42",
+        "parse_status": "PARSED"
+      },
+      "run_id": "8c610c45-e63b-40ac-bf29-25b279bef741"
+    },
+    {
+      "corruption_id": "gsm8k-train-05370-unit_conversion-v1",
+      "experiment": "E5",
+      "original": {
+        "correct": true,
+        "extracted_answer": "56",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-05370",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "56",
+        "parse_status": "PARSED"
+      },
+      "run_id": "3905d830-cbc0-4df4-a83d-56ba615c21d6"
+    },
+    {
+      "corruption_id": "gsm8k-train-00409-arithmetic-v1",
+      "experiment": "E6",
+      "original": {
+        "correct": true,
+        "extracted_answer": "23",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-00409",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "23",
+        "parse_status": "PARSED"
+      },
+      "run_id": "dfa5e804-daf3-4298-8b7d-50b31001d6f6"
+    },
+    {
+      "corruption_id": "gsm8k-train-00667-arithmetic-v1",
+      "experiment": "E6",
+      "original": {
+        "correct": true,
+        "extracted_answer": "6",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-00667",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "6",
+        "parse_status": "PARSED"
+      },
+      "run_id": "f93afe52-9fce-4952-b86c-91064a246c57"
+    },
+    {
+      "corruption_id": "gsm8k-train-01070-unit_conversion-v1",
+      "experiment": "E6",
+      "original": {
+        "correct": true,
+        "extracted_answer": "42",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-01070",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "42",
+        "parse_status": "PARSED"
+      },
+      "run_id": "0da67a22-0a57-401c-bfd1-76250c3ac87d"
+    },
+    {
+      "corruption_id": "gsm8k-train-05370-unit_conversion-v1",
+      "experiment": "E6",
+      "original": {
+        "correct": true,
+        "extracted_answer": "56",
+        "parse_status": "PARSED"
+      },
+      "problem_id": "gsm8k-train-05370",
+      "reevaluated": {
+        "correct": true,
+        "extracted_answer": "56",
+        "parse_status": "PARSED"
+      },
+      "run_id": "45fca609-4a1a-49d3-8e49-7d8f90eaa449"
+    }
+  ],
+  "evaluator_sha256": "a6bba51cc9c7d6b9900686320993cb0768a422c89346a00fbe34b06eb9bf6ae7",
+  "historical_runs_modified": false,
+  "new_model_calls": 0,
+  "parser_fix": "Horizontal whitespace prevents an empty Final answer heading from consuming the following #### marker.",
+  "source_runs": "runs\\phase5-ollama-v3-development\\runs.jsonl",
+  "source_sha256": "1592e827447a3b7768e703c9f0dd32582d1b83a4cb5625f37152cd3aa67da734",
+  "summary": {
+    "changed_evaluations": 1,
+    "correct": 23,
+    "parsed": 24,
+    "runs": 24
+  }
+}

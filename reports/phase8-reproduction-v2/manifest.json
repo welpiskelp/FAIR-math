@@ -1,0 +1,13 @@
+{
+  "accuracy.png": "716f0987248d243f3e5883745ae3ac475ee90a4b4f9848fcc58f86c6ad8b0596",
+  "accuracy.svg": "d46314531571e1041a3a071a62f47eafc5b1697e40fd6abafc9c196845027cd6",
+  "audit.json": "05bc0dc9aae266e0aa571a71c055ef3aefea8078e9389e46c8797cbb276550b1",
+  "cost.png": "d7466220bb923cada23a39c5eab1dc0e5539e6155548a315f78210ec505382ce",
+  "cost.svg": "a2284db802b61135a19bc624a0ab076d3d781532746d742484d3f823ea0ebe93",
+  "detector_predictions.json": "35efafdb37e714244e719c1486581d1819fb1ab3e70cd5eea24a6aa95a3b19de",
+  "failures.json": "e2433c1c9dd78d8e76ffaf8e64b41b81cd79fa966883c2579bfa8f2c8f304760",
+  "paired_comparisons.csv": "66f1557ac8ca72f40695959c3e0618e2f535d00672bdc82cc211bfbe436d7c7b",
+  "report.html": "b9149539c69dd181d3dc87f56eeb9d8d2f1758f3a4671ae617eead91d206da4f",
+  "results.json": "d1deb830b4bb1b0cbe7a92be7e948503da47a6b1279ceda1706a43beeb6536b8",
+  "strategy_metrics.csv": "06000ee3bef7b08d15ca27b96783e721aaa279701c0dea2eb5fc6d058d6c75e0"
+}

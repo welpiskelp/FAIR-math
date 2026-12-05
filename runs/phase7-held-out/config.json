@@ -1,0 +1,38 @@
+{
+  "corruption_report": "data/corruptions/validation_report.json",
+  "corruption_report_sha256": "e9b9ff996098a2dc9ba669d97757c05da90c3a14cea008f81ed457cdb1548cb9",
+  "dataset_manifest": "data/processed/split_manifest.json",
+  "dataset_manifest_sha256": "efc05997294649f16588eedbaed11dca262c9662b6c044472918cfcfb2ad7274",
+  "detector_version": "verifier-v1",
+  "experiment_id": "fair-math-phase5-development",
+  "experiments": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+  ],
+  "freeze_manifest": "freezes/phase6-v2/manifest.json",
+  "freeze_manifest_sha256": "a20c14c1676830894f38c896b4e4bb0bf7344ee525cf1f502e23af6a4619199c",
+  "frozen": true,
+  "model": {
+    "model_id": "qwen3:1.7b",
+    "provider": "ollama",
+    "settings": {
+      "max_output_tokens": 1024,
+      "seed": null,
+      "temperature": 0,
+      "top_p": 1
+    }
+  },
+  "policy_version": "recovery-v1",
+  "prompt_version": "baselines-v3",
+  "schema_version": "1.0",
+  "split": "development",
+  "transport": {
+    "base_url": "http://localhost:11434",
+    "think": false,
+    "timeout_seconds": 300
+  }
+}

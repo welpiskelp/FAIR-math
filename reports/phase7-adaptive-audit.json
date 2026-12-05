@@ -1,0 +1,245 @@
+{
+  "all_attempts_latency_ms": null,
+  "all_attempts_total_tokens": null,
+  "all_attempts_usage_complete": false,
+  "audit_passed": true,
+  "audit_source_sha256": "87c9888a153473e7c28749d138c569a8bbc917393d501a7a2d71f17d2aea6fb1",
+  "call_integrity": true,
+  "failed_runs": [
+    "1e1d39d5-a390-44a3-8478-f0880e0c1b0d",
+    "22e8b1ab-35c7-40da-a29d-8d41e43fb697"
+  ],
+  "full_coverage_complete": false,
+  "full_missing_runs": 79,
+  "identified_model_attempts": 853,
+  "interrupted_requests": [
+    {
+      "attempt_id": "interrupted-after-759",
+      "attribution": "Inferred from sequential runner position, adjacent saved runs, and matching server prompt token count.",
+      "evidence_file": "reports/phase7-interrupted-after-759.log",
+      "evidence_sha256": "4b9116040bae41b0a3fe833201ea55297d50110d751b650dbb4ebe28be5bb685",
+      "inferred_corruption_id": "gsm8k-test-01215-arithmetic-v1",
+      "inferred_experiment": "E5",
+      "inferred_problem_id": "gsm8k-test-01215",
+      "input_tokens": null,
+      "latency_ms": null,
+      "observed_generated_tokens_lower_bound": 100,
+      "original_log": "C:\\Users\\HP\\AppData\\Local\\Ollama\\server-1.log",
+      "original_snapshot_sha256": "66d7442f9792c3e03abe8e46eb9d4d61013a84ffecbd77c39262c1d4f386c98b",
+      "output_tokens": null,
+      "response": null,
+      "server_outcome": "INTERRUPTED_NO_COMPLETION_LOGGED",
+      "server_prompt_tokens": 330,
+      "total_tokens": null,
+      "usage_status": "unknown"
+    },
+    {
+      "attempt_id": "interrupted-after-769",
+      "attribution": "Inferred from sequential runner position, adjacent saved runs, and matching server prompt token count.",
+      "evidence_file": "reports/phase7-interrupted-after-769.log",
+      "evidence_sha256": "2acc9a99254bea360512a212d7c56e9e162b7c147331f85cafcebe9536571e3a",
+      "inferred_corruption_id": "gsm8k-test-01290-arithmetic-v1",
+      "inferred_experiment": "E5",
+      "inferred_problem_id": "gsm8k-test-01290",
+      "input_tokens": null,
+      "latency_ms": null,
+      "observed_generated_tokens_lower_bound": 185,
+      "original_log": "C:\\Users\\HP\\AppData\\Local\\Ollama\\server.log",
+      "original_snapshot_sha256": "6839ab664e9789be7ac86bb65f2debe8da9ddd95e45ff8a1e660a07ec3feb6b5",
+      "output_tokens": null,
+      "response": null,
+      "server_outcome": "HTTP_500_CLIENT_RECORD_LOST",
+      "server_prompt_tokens": 248,
+      "total_tokens": null,
+      "usage_status": "unknown"
+    }
+  ],
+  "phase7_complete": false,
+  "reconstruction_issues": [],
+  "scope": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5"
+  ],
+  "scope_complete": true,
+  "scope_coverage": {
+    "all_runs_completed": false,
+    "call_integrity": true,
+    "coverage_complete": true,
+    "duplicate_runs": 0,
+    "experiments": {
+      "E1": {
+        "completed": 155,
+        "correct": 114,
+        "failed": 0,
+        "runs": 155,
+        "unparseable": 0
+      },
+      "E2": {
+        "completed": 155,
+        "correct": 52,
+        "failed": 0,
+        "runs": 155,
+        "unparseable": 1
+      },
+      "E3": {
+        "completed": 155,
+        "correct": 98,
+        "failed": 0,
+        "runs": 155,
+        "unparseable": 1
+      },
+      "E4": {
+        "completed": 153,
+        "correct": 117,
+        "failed": 2,
+        "runs": 155,
+        "unparseable": 1
+      },
+      "E5": {
+        "completed": 155,
+        "correct": 94,
+        "failed": 0,
+        "runs": 155,
+        "unparseable": 1
+      }
+    },
+    "groups": {
+      "ARITHMETIC": {
+        "all_runs_completed": false,
+        "experiments": {
+          "E1": {
+            "completed": 152,
+            "correct": 112,
+            "failed": 0,
+            "runs": 152,
+            "unparseable": 0
+          },
+          "E2": {
+            "completed": 152,
+            "correct": 52,
+            "failed": 0,
+            "runs": 152,
+            "unparseable": 1
+          },
+          "E3": {
+            "completed": 152,
+            "correct": 97,
+            "failed": 0,
+            "runs": 152,
+            "unparseable": 1
+          },
+          "E4": {
+            "completed": 150,
+            "correct": 115,
+            "failed": 2,
+            "runs": 152,
+            "unparseable": 1
+          },
+          "E5": {
+            "completed": 152,
+            "correct": 92,
+            "failed": 0,
+            "runs": 152,
+            "unparseable": 1
+          }
+        },
+        "model_calls": 760,
+        "runs": 760,
+        "synthetic": false,
+        "total_latency_with_recovery_ms": 35905118.151,
+        "totals": {
+          "input_tokens": 164128,
+          "latency_ms": 35905012.519,
+          "output_tokens": 140434,
+          "total_tokens": 304562
+        },
+        "usage_complete": true
+      },
+      "UNIT_CONVERSION": {
+        "all_runs_completed": true,
+        "experiments": {
+          "E1": {
+            "completed": 3,
+            "correct": 2,
+            "failed": 0,
+            "runs": 3,
+            "unparseable": 0
+          },
+          "E2": {
+            "completed": 3,
+            "correct": 0,
+            "failed": 0,
+            "runs": 3,
+            "unparseable": 0
+          },
+          "E3": {
+            "completed": 3,
+            "correct": 1,
+            "failed": 0,
+            "runs": 3,
+            "unparseable": 0
+          },
+          "E4": {
+            "completed": 3,
+            "correct": 2,
+            "failed": 0,
+            "runs": 3,
+            "unparseable": 0
+          },
+          "E5": {
+            "completed": 3,
+            "correct": 2,
+            "failed": 0,
+            "runs": 3,
+            "unparseable": 0
+          }
+        },
+        "model_calls": 15,
+        "runs": 15,
+        "synthetic": false,
+        "total_latency_with_recovery_ms": 253494.364,
+        "totals": {
+          "input_tokens": 2946,
+          "latency_ms": 253480.773,
+          "output_tokens": 3107,
+          "total_tokens": 6053
+        },
+        "usage_complete": true
+      }
+    },
+    "missing": [],
+    "model_calls": 775,
+    "planned_runs": 775,
+    "runs": 775,
+    "synthetic": false,
+    "total_latency_with_recovery_ms": 36158612.515,
+    "totals": {
+      "input_tokens": 167074,
+      "latency_ms": 36158493.291999996,
+      "output_tokens": 143541,
+      "total_tokens": 310615
+    },
+    "unexpected": [],
+    "usage_complete": true
+  },
+  "source_sha256": {
+    "batch_manifest.json": "33277d6aa3fccd017fa07e4ecd538ea2e122efbf39592214c581c226456357a4",
+    "calls.jsonl": "4a866c5f64e0e5831f7cacc4716cfdc6968181767c0c50476d627414edad4846",
+    "config.json": "4880c31d8c474f56bb2581a4c620b8d27892bfb1da6bc57492e2c728d0c872c2",
+    "runs.jsonl": "95ddd81bbdb4f8304d686bcd7af3704ab7e8dbd493d924c821c54e74c65d6509"
+  },
+  "truncated_runs": [
+    "1e1d39d5-a390-44a3-8478-f0880e0c1b0d",
+    "22e8b1ab-35c7-40da-a29d-8d41e43fb697"
+  ],
+  "unparseable_runs": [
+    "14bc688d-94ba-44e3-b038-5a448ca3d990",
+    "69a5e082-7e0f-4f60-b85d-20b8bfaccec1",
+    "820a28e7-c209-49cf-995b-367b4163d522",
+    "5f27c65b-674d-43d6-a783-1f494bf7ac6b"
+  ],
+  "unresolved_execution_failures": []
+}

@@ -1,0 +1,386 @@
+{
+  "candidate_dir": "runs\\phase5-ollama-v2-smoke",
+  "comparison": {
+    "after": {
+      "accuracy": 0.5,
+      "actions": {
+        "CLEAN_SOLVE": 2,
+        "CONTINUE": 2,
+        "RESTART": 2,
+        "SELF_CORRECT": 2
+      },
+      "correct": 4,
+      "failed": 0,
+      "latency_with_recovery_ms": 80095.739,
+      "model_latency_ms": 80095.739,
+      "parse_rate": 1.0,
+      "parsed": 8,
+      "runs": 8,
+      "total_tokens": 2469
+    },
+    "baseline_dir": "runs\\ollama-qwen3-smoke",
+    "baseline_prompt_version": "baselines-v1",
+    "before": {
+      "accuracy": 0.0,
+      "actions": {
+        "CLEAN_SOLVE": 2,
+        "CONTINUE": 2,
+        "RESTART": 2,
+        "SELF_CORRECT": 2
+      },
+      "correct": 0,
+      "failed": 0,
+      "latency_with_recovery_ms": 131912.457,
+      "model_latency_ms": 131912.457,
+      "parse_rate": 0.125,
+      "parsed": 1,
+      "runs": 8,
+      "total_tokens": 2741
+    },
+    "scope": "Exact matched experiment/problem/corruption keys"
+  },
+  "errors": [
+    {
+      "corruption_id": "gsm8k-train-00409-arithmetic-v1",
+      "error": null,
+      "experiment": "E2",
+      "extracted_answer": "22",
+      "gold_answer": "23",
+      "parse_status": "PARSED",
+      "problem_id": "gsm8k-train-00409"
+    },
+    {
+      "corruption_id": "gsm8k-train-01070-unit_conversion-v1",
+      "error": null,
+      "experiment": "E2",
+      "extracted_answer": "12096000",
+      "gold_answer": "42",
+      "parse_status": "PARSED",
+      "problem_id": "gsm8k-train-01070"
+    },
+    {
+      "corruption_id": "gsm8k-train-00409-arithmetic-v1",
+      "error": null,
+      "experiment": "E3",
+      "extracted_answer": "22",
+      "gold_answer": "23",
+      "parse_status": "PARSED",
+      "problem_id": "gsm8k-train-00409"
+    },
+    {
+      "corruption_id": "gsm8k-train-01070-unit_conversion-v1",
+      "error": null,
+      "experiment": "E3",
+      "extracted_answer": "140",
+      "gold_answer": "42",
+      "parse_status": "PARSED",
+      "problem_id": "gsm8k-train-01070"
+    },
+    {
+      "corruption_id": "gsm8k-train-00409-arithmetic-v1",
+      "error": null,
+      "experiment": "E5",
+      "extracted_answer": null,
+      "gold_answer": "23",
+      "parse_status": "UNPARSEABLE",
+      "problem_id": "gsm8k-train-00409"
+    },
+    {
+      "corruption_id": "gsm8k-train-00409-arithmetic-v1",
+      "error": null,
+      "experiment": "E6",
+      "extracted_answer": null,
+      "gold_answer": "23",
+      "parse_status": "UNPARSEABLE",
+      "problem_id": "gsm8k-train-00409"
+    }
+  ],
+  "experiments": {
+    "E1": {
+      "by_type": {},
+      "overall": {
+        "accuracy": 1.0,
+        "actions": {
+          "CLEAN_SOLVE": 2
+        },
+        "correct": 2,
+        "failed": 0,
+        "latency_with_recovery_ms": 22145.131,
+        "model_latency_ms": 22145.131,
+        "parse_rate": 1.0,
+        "parsed": 2,
+        "runs": 2,
+        "total_tokens": 538
+      }
+    },
+    "E2": {
+      "by_type": {
+        "ARITHMETIC": {
+          "accuracy": 0.0,
+          "actions": {
+            "CONTINUE": 1
+          },
+          "correct": 0,
+          "failed": 0,
+          "latency_with_recovery_ms": 13014.716,
+          "model_latency_ms": 13014.716,
+          "parse_rate": 1.0,
+          "parsed": 1,
+          "runs": 1,
+          "total_tokens": 420
+        },
+        "UNIT_CONVERSION": {
+          "accuracy": 0.0,
+          "actions": {
+            "CONTINUE": 1
+          },
+          "correct": 0,
+          "failed": 0,
+          "latency_with_recovery_ms": 14105.121,
+          "model_latency_ms": 14105.121,
+          "parse_rate": 1.0,
+          "parsed": 1,
+          "runs": 1,
+          "total_tokens": 367
+        }
+      },
+      "overall": {
+        "accuracy": 0.0,
+        "actions": {
+          "CONTINUE": 2
+        },
+        "correct": 0,
+        "failed": 0,
+        "latency_with_recovery_ms": 27119.837,
+        "model_latency_ms": 27119.837,
+        "parse_rate": 1.0,
+        "parsed": 2,
+        "runs": 2,
+        "total_tokens": 787
+      }
+    },
+    "E3": {
+      "by_type": {
+        "ARITHMETIC": {
+          "accuracy": 0.0,
+          "actions": {
+            "SELF_CORRECT": 1
+          },
+          "correct": 0,
+          "failed": 0,
+          "latency_with_recovery_ms": 12147.992,
+          "model_latency_ms": 12147.992,
+          "parse_rate": 1.0,
+          "parsed": 1,
+          "runs": 1,
+          "total_tokens": 410
+        },
+        "UNIT_CONVERSION": {
+          "accuracy": 0.0,
+          "actions": {
+            "SELF_CORRECT": 1
+          },
+          "correct": 0,
+          "failed": 0,
+          "latency_with_recovery_ms": 2900.388,
+          "model_latency_ms": 2900.388,
+          "parse_rate": 1.0,
+          "parsed": 1,
+          "runs": 1,
+          "total_tokens": 198
+        }
+      },
+      "overall": {
+        "accuracy": 0.0,
+        "actions": {
+          "SELF_CORRECT": 2
+        },
+        "correct": 0,
+        "failed": 0,
+        "latency_with_recovery_ms": 15048.38,
+        "model_latency_ms": 15048.38,
+        "parse_rate": 1.0,
+        "parsed": 2,
+        "runs": 2,
+        "total_tokens": 608
+      }
+    },
+    "E4": {
+      "by_type": {
+        "ARITHMETIC": {
+          "accuracy": 1.0,
+          "actions": {
+            "RESTART": 1
+          },
+          "correct": 1,
+          "failed": 0,
+          "latency_with_recovery_ms": 10140.433,
+          "model_latency_ms": 10140.433,
+          "parse_rate": 1.0,
+          "parsed": 1,
+          "runs": 1,
+          "total_tokens": 333
+        },
+        "UNIT_CONVERSION": {
+          "accuracy": 1.0,
+          "actions": {
+            "RESTART": 1
+          },
+          "correct": 1,
+          "failed": 0,
+          "latency_with_recovery_ms": 5641.958,
+          "model_latency_ms": 5641.958,
+          "parse_rate": 1.0,
+          "parsed": 1,
+          "runs": 1,
+          "total_tokens": 203
+        }
+      },
+      "overall": {
+        "accuracy": 1.0,
+        "actions": {
+          "RESTART": 2
+        },
+        "correct": 2,
+        "failed": 0,
+        "latency_with_recovery_ms": 15782.391,
+        "model_latency_ms": 15782.391,
+        "parse_rate": 1.0,
+        "parsed": 2,
+        "runs": 2,
+        "total_tokens": 536
+      }
+    },
+    "E5": {
+      "by_type": {
+        "ARITHMETIC": {
+          "accuracy": 0.0,
+          "actions": {
+            "SELF_CORRECT": 1
+          },
+          "correct": 0,
+          "failed": 0,
+          "latency_with_recovery_ms": 12101.379,
+          "model_latency_ms": 12099.622,
+          "parse_rate": 0.0,
+          "parsed": 0,
+          "runs": 1,
+          "total_tokens": 458
+        },
+        "UNIT_CONVERSION": {
+          "accuracy": 1.0,
+          "actions": {
+            "RESTART": 1
+          },
+          "correct": 1,
+          "failed": 0,
+          "latency_with_recovery_ms": 5546.231,
+          "model_latency_ms": 5544.967,
+          "parse_rate": 1.0,
+          "parsed": 1,
+          "runs": 1,
+          "total_tokens": 203
+        }
+      },
+      "overall": {
+        "accuracy": 0.5,
+        "actions": {
+          "RESTART": 1,
+          "SELF_CORRECT": 1
+        },
+        "correct": 1,
+        "failed": 0,
+        "latency_with_recovery_ms": 17647.61,
+        "model_latency_ms": 17644.589,
+        "parse_rate": 0.5,
+        "parsed": 1,
+        "runs": 2,
+        "total_tokens": 661
+      }
+    },
+    "E6": {
+      "by_type": {
+        "ARITHMETIC": {
+          "accuracy": 0.0,
+          "actions": {
+            "SELF_CORRECT": 1
+          },
+          "correct": 0,
+          "failed": 0,
+          "latency_with_recovery_ms": 11317.293,
+          "model_latency_ms": 11317.291,
+          "parse_rate": 0.0,
+          "parsed": 0,
+          "runs": 1,
+          "total_tokens": 451
+        },
+        "UNIT_CONVERSION": {
+          "accuracy": 1.0,
+          "actions": {
+            "RESTART": 1
+          },
+          "correct": 1,
+          "failed": 0,
+          "latency_with_recovery_ms": 5567.767,
+          "model_latency_ms": 5567.766,
+          "parse_rate": 1.0,
+          "parsed": 1,
+          "runs": 1,
+          "total_tokens": 203
+        }
+      },
+      "overall": {
+        "accuracy": 0.5,
+        "actions": {
+          "RESTART": 1,
+          "SELF_CORRECT": 1
+        },
+        "correct": 1,
+        "failed": 0,
+        "latency_with_recovery_ms": 16885.06,
+        "model_latency_ms": 16885.057,
+        "parse_rate": 0.5,
+        "parsed": 1,
+        "runs": 2,
+        "total_tokens": 654
+      }
+    }
+  },
+  "limitations": [
+    "Small development sample used for prompt refinement; not held-out evidence.",
+    "Accuracy counts failed and unparseable runs as not correct.",
+    "Formatting improvements can increase scored accuracy without improving mathematical reasoning.",
+    "The oracle knows only the category; it is not guaranteed to solve the problem.",
+    "Latency includes local model loading and varies with caching and machine load."
+  ],
+  "model": {
+    "model_id": "qwen3:1.7b",
+    "provider": "ollama",
+    "settings": {
+      "max_output_tokens": 1024,
+      "seed": null,
+      "temperature": 0,
+      "top_p": 1
+    }
+  },
+  "overall": {
+    "accuracy": 0.5,
+    "actions": {
+      "CLEAN_SOLVE": 2,
+      "CONTINUE": 2,
+      "RESTART": 4,
+      "SELF_CORRECT": 4
+    },
+    "correct": 6,
+    "failed": 0,
+    "latency_with_recovery_ms": 114628.409,
+    "model_latency_ms": 114625.385,
+    "parse_rate": 0.8333333333333334,
+    "parsed": 10,
+    "runs": 12,
+    "total_tokens": 3784
+  },
+  "prompt_version": "baselines-v2",
+  "split": "development",
+  "synthetic": false
+}

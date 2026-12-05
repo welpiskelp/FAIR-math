@@ -1,0 +1,15 @@
+{
+  "accounting": "Cumulative logs; inherited calls are copied, not executed again.",
+  "continuation_runner_sha256": "3a40fd1766d340622a4696d408755c63954449f7a12f518c0049df88839811a9",
+  "inherited_calls": 465,
+  "inherited_runs": 465,
+  "selected_planned_runs": 930,
+  "source_directory": "C:\\Users\\HP\\Desktop\\Final Year Projects\\Prompt Eng\\runs\\phase7-first-half",
+  "source_sha256": {
+    "batch_manifest.json": "33277d6aa3fccd017fa07e4ecd538ea2e122efbf39592214c581c226456357a4",
+    "calls.jsonl": "9154301aae526fac44c9965e26654772e377427785474f71c40ba93b1ba450e1",
+    "config.json": "4880c31d8c474f56bb2581a4c620b8d27892bfb1da6bc57492e2c728d0c872c2",
+    "runs.jsonl": "75e3d8a5726d812335ab14c1fc6a131138eff4787fe162ab492bad25eb9e1f5d"
+  },
+  "through_experiment": "E6"
+}

@@ -1,0 +1,144 @@
+{
+  "audit_passed": true,
+  "audit_source_sha256": "f1053e0164e9ca21026615512fc99a2e3e666688e63fef55d841f5abf4f6213e",
+  "call_integrity": true,
+  "failed_runs": [],
+  "full_coverage_complete": false,
+  "full_missing_runs": 465,
+  "reconstruction_issues": [],
+  "scope": [
+    "E1",
+    "E2",
+    "E3"
+  ],
+  "scope_complete": true,
+  "scope_coverage": {
+    "all_runs_completed": true,
+    "call_integrity": true,
+    "coverage_complete": true,
+    "duplicate_runs": 0,
+    "experiments": {
+      "E1": {
+        "completed": 155,
+        "correct": 114,
+        "failed": 0,
+        "runs": 155,
+        "unparseable": 0
+      },
+      "E2": {
+        "completed": 155,
+        "correct": 52,
+        "failed": 0,
+        "runs": 155,
+        "unparseable": 1
+      },
+      "E3": {
+        "completed": 155,
+        "correct": 98,
+        "failed": 0,
+        "runs": 155,
+        "unparseable": 1
+      }
+    },
+    "groups": {
+      "ARITHMETIC": {
+        "all_runs_completed": true,
+        "experiments": {
+          "E1": {
+            "completed": 152,
+            "correct": 112,
+            "failed": 0,
+            "runs": 152,
+            "unparseable": 0
+          },
+          "E2": {
+            "completed": 152,
+            "correct": 52,
+            "failed": 0,
+            "runs": 152,
+            "unparseable": 1
+          },
+          "E3": {
+            "completed": 152,
+            "correct": 97,
+            "failed": 0,
+            "runs": 152,
+            "unparseable": 1
+          }
+        },
+        "model_calls": 456,
+        "runs": 456,
+        "synthetic": false,
+        "total_latency_with_recovery_ms": 30923125.82,
+        "totals": {
+          "input_tokens": 96091,
+          "latency_ms": 30923125.82,
+          "output_tokens": 81655,
+          "total_tokens": 177746
+        },
+        "usage_complete": true
+      },
+      "UNIT_CONVERSION": {
+        "all_runs_completed": true,
+        "experiments": {
+          "E1": {
+            "completed": 3,
+            "correct": 2,
+            "failed": 0,
+            "runs": 3,
+            "unparseable": 0
+          },
+          "E2": {
+            "completed": 3,
+            "correct": 0,
+            "failed": 0,
+            "runs": 3,
+            "unparseable": 0
+          },
+          "E3": {
+            "completed": 3,
+            "correct": 1,
+            "failed": 0,
+            "runs": 3,
+            "unparseable": 0
+          }
+        },
+        "model_calls": 9,
+        "runs": 9,
+        "synthetic": false,
+        "total_latency_with_recovery_ms": 151200.381,
+        "totals": {
+          "input_tokens": 1926,
+          "latency_ms": 151200.381,
+          "output_tokens": 1861,
+          "total_tokens": 3787
+        },
+        "usage_complete": true
+      }
+    },
+    "missing": [],
+    "model_calls": 465,
+    "planned_runs": 465,
+    "runs": 465,
+    "synthetic": false,
+    "total_latency_with_recovery_ms": 31074326.201,
+    "totals": {
+      "input_tokens": 98017,
+      "latency_ms": 31074326.200999998,
+      "output_tokens": 83516,
+      "total_tokens": 181533
+    },
+    "unexpected": [],
+    "usage_complete": true
+  },
+  "source_sha256": {
+    "batch_manifest.json": "33277d6aa3fccd017fa07e4ecd538ea2e122efbf39592214c581c226456357a4",
+    "calls.jsonl": "9154301aae526fac44c9965e26654772e377427785474f71c40ba93b1ba450e1",
+    "config.json": "4880c31d8c474f56bb2581a4c620b8d27892bfb1da6bc57492e2c728d0c872c2",
+    "runs.jsonl": "75e3d8a5726d812335ab14c1fc6a131138eff4787fe162ab492bad25eb9e1f5d"
+  },
+  "unparseable_runs": [
+    "14bc688d-94ba-44e3-b038-5a448ca3d990",
+    "69a5e082-7e0f-4f60-b85d-20b8bfaccec1"
+  ]
+}

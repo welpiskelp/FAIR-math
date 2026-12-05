@@ -1,0 +1,29 @@
+{
+  "audit": "reports/phase7-first-half-audit.json",
+  "completed_runs": 465,
+  "date": "2026-12-02",
+  "frozen_files_verified": true,
+  "full_planned_runs": 930,
+  "inherited_runs": 18,
+  "jsonschema_version": "4.26.0",
+  "model_identity": {
+    "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+    "name": "qwen3:1.7b",
+    "ollama_version": "0.40.17"
+  },
+  "new_calls_planned": 447,
+  "output_directory": "runs/phase7-first-half",
+  "python_version": "3.13.11",
+  "runner_sha256": "3a40fd1766d340622a4696d408755c63954449f7a12f518c0049df88839811a9",
+  "scope": [
+    "E1",
+    "E2",
+    "E3"
+  ],
+  "scope_planned_runs": 465,
+  "status": "COMPLETE",
+  "tests": {
+    "successful": true,
+    "tests_run": 71
+  }
+}

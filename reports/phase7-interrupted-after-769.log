@@ -1,0 +1,44 @@
+[GIN] 2026/12/04 - 12:24:54 | 200 |    6.11s |       127.0.0.1 | POST     "/api/chat"
+srv  server_strea: conv_id= (empty=1)
+slot get_availabl: id  0 | task -1 |  - checking sim = 0.460 (114/248) > 0.100
+slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.460 (> 0.100 thold), f_keep = 0.345
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 330, total state size = 36.098 MiB (draft: 0.000 MiB)
+srv          load:  - looking for better prompt, base f_keep = 0.345, f_sim = 0.460
+srv          load:    - prompt with length     744, lcp =     114, f_keep = 0.153, f_sim = 0.460
+srv          load:    - prompt with length     425, lcp =     114, f_keep = 0.268, f_sim = 0.460
+srv          load:    - prompt with length     557, lcp =     114, f_keep = 0.205, f_sim = 0.460
+srv          load:    - prompt with length     639, lcp =     114, f_keep = 0.178, f_sim = 0.460
+srv          load:    - prompt with length     596, lcp =     114, f_keep = 0.191, f_sim = 0.460
+srv          load:    - prompt with length     441, lcp =     114, f_keep = 0.259, f_sim = 0.460
+srv          load:    - prompt with length     434, lcp =     115, f_keep = 0.265, f_sim = 0.464
+srv          load:    - prompt with length     490, lcp =     115, f_keep = 0.235, f_sim = 0.464
+srv          load:    - prompt with length     330, lcp =     114, f_keep = 0.345, f_sim = 0.460
+srv        update:  - cache state: 9 prompts, 509.309 MiB (limits: 8192.000 MiB, 4096 tokens, 74889 est)
+srv        update:    - prompt 0000020D08211B20:     744 tokens, checkpoints:  0,    81.384 MiB
+srv        update:    - prompt 0000020D080306E0:     425 tokens, checkpoints:  0,    46.490 MiB
+srv        update:    - prompt 0000020D0802F810:     557 tokens, checkpoints:  0,    60.929 MiB
+srv        update:    - prompt 0000020D0802FD10:     639 tokens, checkpoints:  0,    69.899 MiB
+srv        update:    - prompt 0000020D0802F090:     596 tokens, checkpoints:  0,    65.195 MiB
+srv        update:    - prompt 0000020D0802F9F0:     441 tokens, checkpoints:  0,    48.240 MiB
+srv        update:    - prompt 0000020D0802F8B0:     434 tokens, checkpoints:  0,    47.474 MiB
+srv        update:    - prompt 0000020D0802FC70:     490 tokens, checkpoints:  0,    53.600 MiB
+srv        update:    - prompt 0000020D0802FEF0:     330 tokens, checkpoints:  0,    36.098 MiB
+srv  get_availabl: prompt cache update took 35.05 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> ?top-p -> ?min-p -> ?xtc -> temp-ext -> greedy 
+slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 20, top_p = 1.000, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+slot launch_slot_: id  0 | task 2287 | processing task, is_child = 0
+slot   operator(): id  0 | task 2287 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 248
+slot   operator(): id  0 | task 2287 | cached n_tokens = 114, memory_seq_rm [114, end)
+slot init_sampler: id  0 | task 2287 | init sampler, took 0.04 ms, tokens: text = 248, total = 248
+slot print_timing: id  0 | task 2287 | n_gen =    100, tg =  13.96 t/s, tg_3s =  14.10 t/s
+slot print_timing: id  0 | task 2287 | n_gen =    143, tg =  13.97 t/s, tg_3s =  14.00 t/s
+slot print_timing: id  0 | task 2287 | n_gen =    185, tg =  13.97 t/s, tg_3s =  13.95 t/s
+[GIN] 2026/12/04 - 12:25:12 | 500 |   15.16s |       127.0.0.1 | POST     "/api/chat"
+srv          stop: cancel task, id_task = 2287
+slot      release: id  0 | task 2287 | stop processing: n_tokens = 450, truncated = 0
+srv  update_slots: all slots are idle

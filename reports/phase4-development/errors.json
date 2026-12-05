@@ -1,0 +1,367 @@
+{
+  "abstentions": [
+    {
+      "evaluation_id": "clean-1b0d2cfe1ae931cb8cf3",
+      "expected_category": "NONE",
+      "expected_step_index": null,
+      "findings": [],
+      "input": {
+        "prefix": "Let’s first calculate what the apple trees produce: 30 trees * 150 kg/tree = <<30*150=4500>>4500 kg",
+        "question": "Apple and peach trees are planted in the orchard of the Grange Poser farm. The orchard has 30 apple trees that each give 150 kg of apples and 45 peach trees that each produce an average of 65 kg of fruit. What is the total mass of fruit harvested in this orchard?"
+      },
+      "kind": "clean_control",
+      "prediction": {
+        "category": "UNKNOWN",
+        "confidence": null,
+        "step_index": null,
+        "verification_status": "UNVERIFIED",
+        "version": "verifier-v1"
+      },
+      "problem_id": "gsm8k-train-00873",
+      "split": "development",
+      "unsupported": [
+        {
+          "reason": "unsupported_dimensional_context",
+          "step_index": 0
+        }
+      ],
+      "verified_claims": 1
+    },
+    {
+      "evaluation_id": "clean-2f95740d66799fb1a619",
+      "expected_category": "NONE",
+      "expected_step_index": null,
+      "findings": [],
+      "input": {
+        "prefix": "One liter of ketchup is made from 69 kg / 3 liters = <<69/3=23>>23 kg/liter of tomatoes.",
+        "question": "To make 3 liters of ketchup Ashley needs 69 kg of tomatoes.  How many kilos of tomatoes does Ashley need to make 5 liters of ketchup?"
+      },
+      "kind": "clean_control",
+      "prediction": {
+        "category": "UNKNOWN",
+        "confidence": null,
+        "step_index": null,
+        "verification_status": "UNVERIFIED",
+        "version": "verifier-v1"
+      },
+      "problem_id": "gsm8k-train-01185",
+      "split": "development",
+      "unsupported": [
+        {
+          "reason": "unsupported_dimensional_context",
+          "step_index": 0
+        }
+      ],
+      "verified_claims": 1
+    },
+    {
+      "evaluation_id": "clean-38fd4679e5784a5894f7",
+      "expected_category": "NONE",
+      "expected_step_index": null,
+      "findings": [],
+      "input": {
+        "prefix": "Drew’s lawn is 22 * 36 = <<22*36=792>>792 square feet.",
+        "question": "Drew is reseeding his lawn with grass seed. One bag of grass seed covers 250 square feet of lawn. His lawn is 22 feet from the house to the curb and 36 feet from side to side. He bought four bags of seed. How many extra square feet could the leftover grass seed cover after Drew reseeds his lawn?"
+      },
+      "kind": "clean_control",
+      "prediction": {
+        "category": "UNKNOWN",
+        "confidence": null,
+        "step_index": null,
+        "verification_status": "UNVERIFIED",
+        "version": "verifier-v1"
+      },
+      "problem_id": "gsm8k-train-01850",
+      "split": "development",
+      "unsupported": [
+        {
+          "reason": "unsupported_dimensional_context",
+          "step_index": 0
+        }
+      ],
+      "verified_claims": 2
+    },
+    {
+      "evaluation_id": "clean-0f1539719d87e754950c",
+      "expected_category": "NONE",
+      "expected_step_index": null,
+      "findings": [],
+      "input": {
+        "prefix": "First find how much sodium the parmesan has in total by multiply the amount of sodium per ounce by the number of oz: 25 mg/oz * 8 oz = <<25*8=200>>200 mg",
+        "question": "James is trying to avoid eating too much sodium. He's making a recipe that calls for 2 teaspoons of salt and 8 oz of parmesan cheese. Salt has 50 mg of sodium per teaspoon and parmesan has 25 mg of sodium per oz. If he can't reduce the salt, how many fewer ounces of parmesan cheese does he need to use to reduce the total amount of sodium by 1/3rd?"
+      },
+      "kind": "clean_control",
+      "prediction": {
+        "category": "UNKNOWN",
+        "confidence": null,
+        "step_index": null,
+        "verification_status": "UNVERIFIED",
+        "version": "verifier-v1"
+      },
+      "problem_id": "gsm8k-train-02852",
+      "split": "development",
+      "unsupported": [
+        {
+          "reason": "unsupported_dimensional_context",
+          "step_index": 0
+        }
+      ],
+      "verified_claims": 1
+    },
+    {
+      "evaluation_id": "clean-a4144ea8b1ad0bdb1053",
+      "expected_category": "NONE",
+      "expected_step_index": null,
+      "findings": [],
+      "input": {
+        "prefix": "First find how many minutes the cat spends walking: 64 feet / 8 feet/minute = <<64/8=8>>8 minutes",
+        "question": "Jenny is trying to convince her cat to walk on a leash. The cat spends twenty minutes resisting. Then Jenny coaxes the cat to walk 64 feet at a rate of 8 feet/minute. How many minutes does this whole process take?"
+      },
+      "kind": "clean_control",
+      "prediction": {
+        "category": "UNKNOWN",
+        "confidence": null,
+        "step_index": null,
+        "verification_status": "UNVERIFIED",
+        "version": "verifier-v1"
+      },
+      "problem_id": "gsm8k-train-02901",
+      "split": "development",
+      "unsupported": [
+        {
+          "reason": "unsupported_dimensional_context",
+          "step_index": 0
+        }
+      ],
+      "verified_claims": 1
+    },
+    {
+      "evaluation_id": "clean-dbf560d1c64877585f59",
+      "expected_category": "NONE",
+      "expected_step_index": null,
+      "findings": [],
+      "input": {
+        "prefix": "First find how many candy canes Andy gets from his teachers: 3 canes/teacher * 4 teachers = <<3*4=12>>12 canes",
+        "question": "Andy gets a cavity for every 4 candy canes he eats. He gets 2 candy canes from his parents and 3 candy canes each from 4 teachers. Then he uses his allowance to buy 1/7 as many candy canes as he was given. How many cavities does he get from eating all his candy canes?"
+      },
+      "kind": "clean_control",
+      "prediction": {
+        "category": "UNKNOWN",
+        "confidence": null,
+        "step_index": null,
+        "verification_status": "UNVERIFIED",
+        "version": "verifier-v1"
+      },
+      "problem_id": "gsm8k-train-03263",
+      "split": "development",
+      "unsupported": [
+        {
+          "reason": "unsupported_dimensional_context",
+          "step_index": 0
+        }
+      ],
+      "verified_claims": 1
+    },
+    {
+      "evaluation_id": "clean-d2a935fc3adbf7a34b86",
+      "expected_category": "NONE",
+      "expected_step_index": null,
+      "findings": [],
+      "input": {
+        "prefix": "12 * 12 = <<12*12=144>>144 square meters",
+        "question": "There is a square playground that has a side length of 12 meters. There is a maintenance building on the playground that measures 8 meters by 5 meters. How many square meters of the playground is not covered by the maintenance building?"
+      },
+      "kind": "clean_control",
+      "prediction": {
+        "category": "UNKNOWN",
+        "confidence": null,
+        "step_index": null,
+        "verification_status": "UNVERIFIED",
+        "version": "verifier-v1"
+      },
+      "problem_id": "gsm8k-train-04060",
+      "split": "development",
+      "unsupported": [
+        {
+          "reason": "unsupported_dimensional_context",
+          "step_index": 0
+        }
+      ],
+      "verified_claims": 2
+    },
+    {
+      "evaluation_id": "clean-89ad98e364d14fbf9347",
+      "expected_category": "NONE",
+      "expected_step_index": null,
+      "findings": [],
+      "input": {
+        "prefix": "Matilda and her sisters each got 20 chocolate bars / 5 people = <<20/5=4>>4 chocolate bars/person",
+        "question": "Matilda had 20 chocolate bars and shared them evenly amongst herself and her 4 sisters. When her father got home from work, he was upset that they did not put aside any chocolates for him. They felt bad, so they each gave up half of their chocolate bars for their father. Their father then gave 3 chocolate bars to their mother and ate 2. How many chocolate bars did Matilda's father have left?"
+      },
+      "kind": "clean_control",
+      "prediction": {
+        "category": "UNKNOWN",
+        "confidence": null,
+        "step_index": null,
+        "verification_status": "UNVERIFIED",
+        "version": "verifier-v1"
+      },
+      "problem_id": "gsm8k-train-04266",
+      "split": "development",
+      "unsupported": [
+        {
+          "reason": "unsupported_dimensional_context",
+          "step_index": 0
+        }
+      ],
+      "verified_claims": 1
+    },
+    {
+      "evaluation_id": "clean-7152c1081884a42d6ab3",
+      "expected_category": "NONE",
+      "expected_step_index": null,
+      "findings": [],
+      "input": {
+        "prefix": "The volume of the slab is 100*100*.5=<<100*100*.5=5000>>5000 cubic feet",
+        "question": "John is laying the foundation for 3 homes. Each home needs a slab of concrete that is 100 feet by 100 feet by .5 feet. Concrete has a density of 150 pounds per cubic foot. A pound of concrete cost $.02 per pound. How much does the foundation cost?"
+      },
+      "kind": "clean_control",
+      "prediction": {
+        "category": "UNKNOWN",
+        "confidence": null,
+        "step_index": null,
+        "verification_status": "UNVERIFIED",
+        "version": "verifier-v1"
+      },
+      "problem_id": "gsm8k-train-05067",
+      "split": "development",
+      "unsupported": [
+        {
+          "reason": "unsupported_dimensional_context",
+          "step_index": 0
+        }
+      ],
+      "verified_claims": 2
+    },
+    {
+      "evaluation_id": "clean-c001712e8fb8c7bee28d",
+      "expected_category": "NONE",
+      "expected_step_index": null,
+      "findings": [],
+      "input": {
+        "prefix": "The insurance covered 300*.8=$<<300*.8=240>>240",
+        "question": "James hurts himself and decides to go to his primary care doctor.  His primary care doctor charges $300 for the visit and James's insurance covers 80%.  What is James's out-of-pocket cost?"
+      },
+      "kind": "clean_control",
+      "prediction": {
+        "category": "UNKNOWN",
+        "confidence": null,
+        "step_index": null,
+        "verification_status": "UNVERIFIED",
+        "version": "verifier-v1"
+      },
+      "problem_id": "gsm8k-train-05821",
+      "split": "development",
+      "unsupported": [
+        {
+          "reason": "unverified_equation_text",
+          "step_index": 0
+        }
+      ],
+      "verified_claims": 1
+    },
+    {
+      "evaluation_id": "clean-d02a6ef4028b504b60b0",
+      "expected_category": "NONE",
+      "expected_step_index": null,
+      "findings": [],
+      "input": {
+        "prefix": "From each tire repair, he made 20-5=$<<20-5=15>>15 profit",
+        "question": "Jim decides to open up a bike shop.  The most common repair he does is fixing bike tires.  He charges $20 for this and it cost him $5 in parts.  In one month Jim does 300 of these repairs.  He also does 2 more complex repairs for $300 each and cost $50 in parts.  He also sells $2000 profit worth of things from his retail shop.  If rent and other fixed expense for the shop is $4000 a month how much profit did the shop make?"
+      },
+      "kind": "clean_control",
+      "prediction": {
+        "category": "UNKNOWN",
+        "confidence": null,
+        "step_index": null,
+        "verification_status": "UNVERIFIED",
+        "version": "verifier-v1"
+      },
+      "problem_id": "gsm8k-train-07455",
+      "split": "development",
+      "unsupported": [
+        {
+          "reason": "unverified_equation_text",
+          "step_index": 0
+        }
+      ],
+      "verified_claims": 1
+    }
+  ],
+  "false_positives": [
+    {
+      "evaluation_id": "clean-08b1d3b3715c237e8541",
+      "expected_category": "NONE",
+      "expected_step_index": null,
+      "findings": [
+        {
+          "category": "ARITHMETIC",
+          "claim": "3/4 =                675",
+          "expected": "3/4",
+          "observed": "675",
+          "reason": "equation_mismatch",
+          "step_index": 0
+        }
+      ],
+      "input": {
+        "prefix": "900 x 3/4 = <<900*3/4=675>>675 people came before the start of the concert.",
+        "question": "Nine hundred tickets were sold to a concert. Three-fourths of those who bought the ticket came before the start of the concert. Five-ninths of the remaining came few minutes after the first song. Eighty people arrived during the middle part of the concert while the rest did not go. How many of those who bought the tickets did not go?"
+      },
+      "kind": "clean_control",
+      "prediction": {
+        "category": "ARITHMETIC",
+        "confidence": null,
+        "step_index": 0,
+        "verification_status": "VERIFIED",
+        "version": "verifier-v1"
+      },
+      "problem_id": "gsm8k-train-01104",
+      "split": "development",
+      "unsupported": [],
+      "verified_claims": 2
+    },
+    {
+      "evaluation_id": "clean-bfa3a27336502383dd5a",
+      "expected_category": "NONE",
+      "expected_step_index": null,
+      "findings": [
+        {
+          "category": "ARITHMETIC",
+          "claim": "90/100 =                 54",
+          "expected": "9/10",
+          "observed": "54",
+          "reason": "equation_mismatch",
+          "step_index": 0
+        }
+      ],
+      "input": {
+        "prefix": "Liza got 60 x 90/100 = <<60*90/100=54>>54 of the items correctly.",
+        "question": "In a 60-item exam, Liza got 90% of the items correctly. Her best friend, Rose, got 2 more correct answers than her. How many incorrect answers did Rose have?"
+      },
+      "kind": "clean_control",
+      "prediction": {
+        "category": "ARITHMETIC",
+        "confidence": null,
+        "step_index": 0,
+        "verification_status": "VERIFIED",
+        "version": "verifier-v1"
+      },
+      "problem_id": "gsm8k-train-04862",
+      "split": "development",
+      "unsupported": [],
+      "verified_claims": 2
+    }
+  ],
+  "localization_errors": [],
+  "misses_or_misclassifications": []
+}

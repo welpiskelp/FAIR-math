@@ -1,0 +1,35 @@
+{
+  "corruption_report": "data/corruptions/validation_report.json",
+  "corruption_report_sha256": "e9b9ff996098a2dc9ba669d97757c05da90c3a14cea008f81ed457cdb1548cb9",
+  "dataset_manifest": "data/processed/split_manifest.json",
+  "dataset_manifest_sha256": "efc05997294649f16588eedbaed11dca262c9662b6c044472918cfcfb2ad7274",
+  "detector_version": null,
+  "experiment_id": "fair-math-phase3-live-smoke",
+  "experiments": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+  ],
+  "frozen": false,
+  "model": {
+    "model_id": "gpt-4o-mini-2024-07-18",
+    "provider": "openai_compatible",
+    "settings": {
+      "max_output_tokens": 1024,
+      "seed": null,
+      "temperature": 0,
+      "top_p": 1
+    }
+  },
+  "policy_version": null,
+  "prompt_version": "baselines-v1",
+  "schema_version": "1.0",
+  "split": "development",
+  "transport": {
+    "api_key_env": "OPENAI_API_KEY",
+    "base_url": "https://api.openai.com/v1",
+    "timeout_seconds": 60,
+    "token_parameter": "max_completion_tokens"
+  }
+}

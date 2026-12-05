@@ -1,0 +1,58 @@
+{
+  "all_runs_completed": true,
+  "experiments": {
+    "E1": {
+      "completed": 2,
+      "correct": 2,
+      "failed": 0,
+      "runs": 2,
+      "unparseable": 0
+    },
+    "E2": {
+      "completed": 2,
+      "correct": 0,
+      "failed": 0,
+      "runs": 2,
+      "unparseable": 0
+    },
+    "E3": {
+      "completed": 2,
+      "correct": 0,
+      "failed": 0,
+      "runs": 2,
+      "unparseable": 0
+    },
+    "E4": {
+      "completed": 2,
+      "correct": 2,
+      "failed": 0,
+      "runs": 2,
+      "unparseable": 0
+    },
+    "E5": {
+      "completed": 2,
+      "correct": 1,
+      "failed": 0,
+      "runs": 2,
+      "unparseable": 1
+    },
+    "E6": {
+      "completed": 2,
+      "correct": 1,
+      "failed": 0,
+      "runs": 2,
+      "unparseable": 1
+    }
+  },
+  "model_calls": 12,
+  "runs": 12,
+  "synthetic": false,
+  "total_latency_with_recovery_ms": 114628.409,
+  "totals": {
+    "input_tokens": 2562,
+    "latency_ms": 114625.385,
+    "output_tokens": 1222,
+    "total_tokens": 3784
+  },
+  "usage_complete": true
+}

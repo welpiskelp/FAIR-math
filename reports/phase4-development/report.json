@@ -1,0 +1,95 @@
+{
+  "code_sha256": {
+    "detector.py": "282199ffbd493ac946d1bbbce335411014b516e8e6bef8d28f1b3dbff654c734",
+    "evaluate_detector.py": "d52c24f31602c441fdcc18007afd5524e6d827877d9138b4264efa55359f2d2f",
+    "verification.py": "1f34c401293cc0922b0d9927ea5cb66b260a03674d3d2f20dd5e5dcac4b39da6"
+  },
+  "corruption_report_sha256": "e9b9ff996098a2dc9ba669d97757c05da90c3a14cea008f81ed457cdb1548cb9",
+  "counts": {
+    "clean_control": 79,
+    "corrupted": 79
+  },
+  "dataset_manifest_sha256": "efc05997294649f16588eedbaed11dca262c9662b6c044472918cfcfb2ad7274",
+  "detector_version": "verifier-v1",
+  "error_counts": {
+    "abstentions": 11,
+    "false_positives": 2,
+    "localization_errors": 0,
+    "misses_or_misclassifications": 0
+  },
+  "limitations": [
+    "Development diagnostics only; no held-out evaluation",
+    "Paired clean controls share problems with corrupted examples and are not independent samples",
+    "Only two eligible development unit-conversion cases",
+    "Generator and verifier share pure arithmetic primitives and a unit table; high scores do not establish general detection ability",
+    "NONE means no discrepancy in supported explicit claims, not verified natural-language reasoning",
+    "Unknown/unsupported claims are abstentions, not evidence of correctness"
+  ],
+  "metrics": {
+    "binary_detection": {
+      "clean_false_positive_rate": 0.02531645569620253,
+      "false_negatives": 0,
+      "false_positives": 2,
+      "precision": 0.9753086419753086,
+      "recall": 1.0,
+      "true_positives": 79
+    },
+    "by_type": {
+      "ARITHMETIC": {
+        "correctly_localized": 77,
+        "false_negatives": 0,
+        "false_positives": 2,
+        "joint_classification_localization_recall": 1.0,
+        "localization_accuracy_on_true_positives": 1.0,
+        "precision": 0.9746835443037974,
+        "recall": 1.0,
+        "support": 77,
+        "true_positives": 77
+      },
+      "UNIT_CONVERSION": {
+        "correctly_localized": 2,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "joint_classification_localization_recall": 1.0,
+        "localization_accuracy_on_true_positives": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 2,
+        "true_positives": 2
+      }
+    },
+    "classification_accuracy": 0.9177215189873418,
+    "confusion_matrix": {
+      "ARITHMETIC": {
+        "ARITHMETIC": 77,
+        "NONE": 0,
+        "UNIT_CONVERSION": 0,
+        "UNKNOWN": 0
+      },
+      "NONE": {
+        "ARITHMETIC": 2,
+        "NONE": 66,
+        "UNIT_CONVERSION": 0,
+        "UNKNOWN": 11
+      },
+      "UNIT_CONVERSION": {
+        "ARITHMETIC": 0,
+        "NONE": 0,
+        "UNIT_CONVERSION": 2,
+        "UNKNOWN": 0
+      },
+      "UNKNOWN": {
+        "ARITHMETIC": 0,
+        "NONE": 0,
+        "UNIT_CONVERSION": 0,
+        "UNKNOWN": 0
+      }
+    },
+    "unknown_count": 11
+  },
+  "model_calls": 0,
+  "predictions_sha256": "6083efce81ea2ed30fb1aef83497974440acfa911c18f62c1b8d5cb835380df7",
+  "schema_version": "1.0",
+  "split": "development",
+  "unique_problems": 79
+}

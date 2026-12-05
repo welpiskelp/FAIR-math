@@ -1,0 +1,34 @@
+{
+  "accounting": "Continuation output contains inherited calls; do not sum it with its source batch.",
+  "audit_jsonschema_version": "4.23.0",
+  "audit_python_version": "3.11.2",
+  "blockers": [
+    "Ollama server version differs from frozen identity; no new inference performed.",
+    "Original venv base Python is inaccessible. Alternate Python has jsonschema 4.23.0; installing pinned requirements in a new environment was blocked by network permissions."
+  ],
+  "call_integrity": true,
+  "continuation_command_after_restoring_environment": ".\\.venv\\Scripts\\python -m fair_math.resume_held_out --output-dir runs/phase7-held-out-complete",
+  "date": "2026-12-01",
+  "expected_model_identity": {
+    "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+    "name": "qwen3:1.7b",
+    "ollama_version": "0.40.17"
+  },
+  "frozen_files_verified": true,
+  "installed_model_identity": {
+    "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+    "name": "qwen3:1.7b",
+    "ollama_version": "0.40.19"
+  },
+  "planned_runs": 930,
+  "remaining_runs": 912,
+  "required_jsonschema_version": "4.26.0",
+  "saved_runs": 18,
+  "source_sha256": {
+    "batch_manifest.json": "33277d6aa3fccd017fa07e4ecd538ea2e122efbf39592214c581c226456357a4",
+    "calls.jsonl": "e6ce29376d65ec03b597b6c104b998db3b7613f6fd3686629df82212fb18a43c",
+    "config.json": "4880c31d8c474f56bb2581a4c620b8d27892bfb1da6bc57492e2c728d0c872c2",
+    "runs.jsonl": "ef0dc7f35f3fb81a7b6bdc90ed7b1a8a2156541915c21f8574c6f547eb0d1482"
+  },
+  "status": "BLOCKED"
+}

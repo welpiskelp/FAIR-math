@@ -1,0 +1,13 @@
+test_changed_design_rejected (test_phase7.HeldOutTests.test_changed_design_rejected) ... ok
+test_full_plan_and_missing_coverage (test_phase7.HeldOutTests.test_full_plan_and_missing_coverage) ... ok
+test_audit_reconstructs_prompts_even_when_call_logs_match (test_phase7_resume.ContinuationTests.test_audit_reconstructs_prompts_even_when_call_logs_match) ... ok
+test_changed_plan_rejected (test_phase7_resume.ContinuationTests.test_changed_plan_rejected) ... ok
+test_failed_preflight_creates_no_output (test_phase7_resume.ContinuationTests.test_failed_preflight_creates_no_output) ... ok
+test_first_half_stops_after_e3_and_keeps_full_plan (test_phase7_resume.ContinuationTests.test_first_half_stops_after_e3_and_keeps_full_plan) ... ok
+test_only_missing_runs_execute_and_source_is_preserved (test_phase7_resume.ContinuationTests.test_only_missing_runs_execute_and_source_is_preserved) ... ok
+test_orphan_call_rejected (test_phase7_resume.ContinuationTests.test_orphan_call_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 7.408s
+
+OK

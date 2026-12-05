@@ -1,0 +1,15 @@
+{
+  "code_sha256": {
+    "evaluation.py": "da90b455bdbc3cec262a9bd989d7abff5b8ceb0b26489d8c56f57e1f29d7f10f",
+    "inference.py": "cb4eb077c1780668428e600270320465207942817b4bdaee0c6db0433c2beec9",
+    "prompts.py": "a65da694fe4d6ba26847fce67b6efce62a4b89b78686c72c6630bd1f52927aaa",
+    "run_baselines.py": "2924197a31586ec3e3bba159fe4628b71443e832f802c3fea3371cb0612cfebc"
+  },
+  "config_sha256": "d5d9e183fdba22ce37a4f47d580753745231edce67f71af98c2f4c7ed08d6e1a",
+  "per_type": 1,
+  "planned_runs": 8,
+  "selected_corruption_ids": [
+    "gsm8k-train-00409-arithmetic-v1",
+    "gsm8k-train-01070-unit_conversion-v1"
+  ]
+}

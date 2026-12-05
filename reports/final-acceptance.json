@@ -1,0 +1,60 @@
+{
+  "artifact_hashes_verified": true,
+  "byte_identical_reproduction_verified": true,
+  "checks": [
+    {
+      "evidence": "Implementation and 79 passing tests are verified. Strict per-call recording requirements FR-03/FR-09 cannot be certified for two interrupted requests. FR-10 reports unavailable totals as unknown under analysis-v1.",
+      "item": "FR-01 through FR-10 are implemented and verified.",
+      "status": "QUALIFIED"
+    },
+    {
+      "evidence": "930/930 planned records, 155 per strategy; frozen settings and reconstructed prompts match. Four failed and seven unparseable outcomes remain in denominators.",
+      "item": "E1 through E6 are completed with consistent settings.",
+      "status": "PASS"
+    },
+    {
+      "evidence": "Phase 6 freeze predates held-out execution; frozen prompt, detector, policy, analysis and model configuration checksums still match. This certifies repository provenance, not unobservable activity outside the project.",
+      "item": "Held-out test cases were not used for prompt or policy selection.",
+      "status": "PASS"
+    },
+    {
+      "evidence": "Phase 8 reports all six strategies on 152 arithmetic and three unit-conversion cases, with separate detector diagnostics.",
+      "item": "Arithmetic and unit-conversion corruptions are separately analyzed.",
+      "status": "PASS"
+    },
+    {
+      "evidence": "E5 detection is reconstructed from question and visible prefix only. E6 supplies only the known category to the policy; original steps, gold answers and oracle step locations are not passed to recovery prompts.",
+      "item": "Detector outputs do not access injected labels except in E6's explicitly oracle-informed policy.",
+      "status": "PASS"
+    },
+    {
+      "evidence": "Overall and per-type metrics, paired comparisons, CSV/JSON and figures reproduce byte-for-byte. E1/E2 recovery is not applicable; missing costs remain null, never zero.",
+      "item": "Accuracy, recovery rate, precision/recall, tokens, and latency are reported.",
+      "status": "PASS"
+    },
+    {
+      "evidence": "All 930 saved runs and nested/raw calls reconcile and analysis reproduces. Two additional interrupted requests have server evidence but no complete client response/usage/latency record. Two logged HTTP failures also lack token usage. Unconditional full-record coverage is not established.",
+      "item": "Full run records support reproducibility and auditing.",
+      "status": "QUALIFIED"
+    }
+  ],
+  "date": "2026-12-04",
+  "evidence": [
+    "reports/phase8-final-v2/report.html",
+    "reports/phase8-final-v2/audit.json",
+    "reports/phase8-verification.json",
+    "reports/phase7-interruption-review.json",
+    "reports/phase7-failure-review.json",
+    "configs/analysis.json"
+  ],
+  "freeze_verified": true,
+  "identified_attempts": 932,
+  "passed_items": 5,
+  "planned_results": 930,
+  "qualified_items": 2,
+  "remaining_gap": "Lost client records and missing usage cannot be reconstructed from current evidence. Closing these strict checklist items requires an explicit acceptance exception or a separately planned, fully logged replacement evaluation; do not fabricate data or silently rerun selected outcomes.",
+  "status": "REVIEW_COMPLETE_WITH_UNRESOLVED_ACCEPTANCE_EXCEPTIONS",
+  "tested_sources_unchanged": true,
+  "tests_run": 79,
+  "unconditional_acceptance": false
+}

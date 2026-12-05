@@ -1,0 +1,15 @@
+{
+  "accounting": "Cumulative logs; inherited calls are copied, not executed again.",
+  "continuation_runner_sha256": "3a40fd1766d340622a4696d408755c63954449f7a12f518c0049df88839811a9",
+  "inherited_calls": 759,
+  "inherited_runs": 759,
+  "selected_planned_runs": 930,
+  "source_directory": "C:\\Users\\HP\\Desktop\\Final Year Projects\\Prompt Eng\\runs\\phase7-held-out-complete",
+  "source_sha256": {
+    "batch_manifest.json": "33277d6aa3fccd017fa07e4ecd538ea2e122efbf39592214c581c226456357a4",
+    "calls.jsonl": "36fa156bccb3cf2b8b870485610938ad60099d66cf668b25f38fbfb611f95ccb",
+    "config.json": "4880c31d8c474f56bb2581a4c620b8d27892bfb1da6bc57492e2c728d0c872c2",
+    "runs.jsonl": "6f65fe8d185b01f741c6f7382dfd81c5515cb81f9bc38dd7106396844502b2c4"
+  },
+  "through_experiment": "E6"
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "Freeze manifest, settings, current files, and snapshots match",
+    "Installed model digest and Ollama version match",
+    "Frozen runner preflight loads 100 development cases and 79 eligible corruptions"
+  ],
+  "freeze_manifest_sha256": "e13f8f2edb745b2d88befae9faf24eb6970a514c2b4614e5d4bae060602789cc",
+  "frozen_config": "configs/experiment.frozen.json",
+  "frozen_config_sha256": "91f4092fc2ead3a7bb6f7d27c0f1138649a803a46e94e16b87f147ca534cccad",
+  "locked_files": 57,
+  "new_model_calls": 0,
+  "phase7_status": "Not started",
+  "status": "PASS"
+}

@@ -1,0 +1,362 @@
+[GIN] 2026/12/04 - 02:50:42 | 200 |   21.72s |       127.0.0.1 | POST     "/api/chat"
+srv  server_strea: conv_id= (empty=1)
+slot get_availabl: id  0 | task -1 |  - checking sim = 0.345 (114/330) > 0.100
+slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.345 (> 0.100 thold), f_keep = 0.169
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 674, total state size = 73.727 MiB (draft: 0.000 MiB)
+srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 30.191 MiB)
+srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 26.691 MiB)
+srv          load:  - looking for better prompt, base f_keep = 0.169, f_sim = 0.345
+srv          load:    - prompt with length     336, lcp =       3, f_keep = 0.009, f_sim = 0.009
+srv          load:    - prompt with length     251, lcp =       3, f_keep = 0.012, f_sim = 0.009
+srv          load:    - prompt with length     247, lcp =       3, f_keep = 0.012, f_sim = 0.009
+srv          load:    - prompt with length     388, lcp =       3, f_keep = 0.008, f_sim = 0.009
+srv          load:    - prompt with length     211, lcp =       3, f_keep = 0.014, f_sim = 0.009
+srv          load:    - prompt with length     377, lcp =       3, f_keep = 0.008, f_sim = 0.009
+srv          load:    - prompt with length     294, lcp =       3, f_keep = 0.010, f_sim = 0.009
+srv          load:    - prompt with length     279, lcp =       3, f_keep = 0.011, f_sim = 0.009
+srv          load:    - prompt with length     480, lcp =       3, f_keep = 0.006, f_sim = 0.009
+srv          load:    - prompt with length     197, lcp =       3, f_keep = 0.015, f_sim = 0.009
+srv          load:    - prompt with length     232, lcp =       3, f_keep = 0.013, f_sim = 0.009
+srv          load:    - prompt with length     448, lcp =       3, f_keep = 0.007, f_sim = 0.009
+srv          load:    - prompt with length     410, lcp =       3, f_keep = 0.007, f_sim = 0.009
+srv          load:    - prompt with length     305, lcp =       3, f_keep = 0.010, f_sim = 0.009
+srv          load:    - prompt with length     324, lcp =       3, f_keep = 0.009, f_sim = 0.009
+srv          load:    - prompt with length     299, lcp =       3, f_keep = 0.010, f_sim = 0.009
+srv          load:    - prompt with length     242, lcp =       3, f_keep = 0.012, f_sim = 0.009
+srv          load:    - prompt with length     238, lcp =       3, f_keep = 0.013, f_sim = 0.009
+srv          load:    - prompt with length     263, lcp =       3, f_keep = 0.011, f_sim = 0.009
+srv          load:    - prompt with length     352, lcp =       3, f_keep = 0.009, f_sim = 0.009
+srv          load:    - prompt with length     492, lcp =       3, f_keep = 0.006, f_sim = 0.009
+srv          load:    - prompt with length     329, lcp =       3, f_keep = 0.009, f_sim = 0.009
+srv          load:    - prompt with length     513, lcp =       3, f_keep = 0.006, f_sim = 0.009
+srv          load:    - prompt with length     283, lcp =       3, f_keep = 0.011, f_sim = 0.009
+srv          load:    - prompt with length     437, lcp =       3, f_keep = 0.007, f_sim = 0.009
+srv          load:    - prompt with length     359, lcp =       3, f_keep = 0.008, f_sim = 0.009
+srv          load:    - prompt with length     347, lcp =       3, f_keep = 0.009, f_sim = 0.009
+srv          load:    - prompt with length     277, lcp =       3, f_keep = 0.011, f_sim = 0.009
+srv          load:    - prompt with length     360, lcp =       3, f_keep = 0.008, f_sim = 0.009
+srv          load:    - prompt with length     257, lcp =       3, f_keep = 0.012, f_sim = 0.009
+srv          load:    - prompt with length     215, lcp =       3, f_keep = 0.014, f_sim = 0.009
+srv          load:    - prompt with length     328, lcp =       3, f_keep = 0.009, f_sim = 0.009
+srv          load:    - prompt with length     267, lcp =       3, f_keep = 0.011, f_sim = 0.009
+srv          load:    - prompt with length     388, lcp =       3, f_keep = 0.008, f_sim = 0.009
+srv          load:    - prompt with length     323, lcp =       3, f_keep = 0.009, f_sim = 0.009
+srv          load:    - prompt with length     578, lcp =       3, f_keep = 0.005, f_sim = 0.009
+srv          load:    - prompt with length     288, lcp =       3, f_keep = 0.010, f_sim = 0.009
+srv          load:    - prompt with length     455, lcp =       3, f_keep = 0.007, f_sim = 0.009
+srv          load:    - prompt with length     505, lcp =       3, f_keep = 0.006, f_sim = 0.009
+srv          load:    - prompt with length     311, lcp =       3, f_keep = 0.010, f_sim = 0.009
+srv          load:    - prompt with length     376, lcp =       3, f_keep = 0.008, f_sim = 0.009
+srv          load:    - prompt with length     228, lcp =       3, f_keep = 0.013, f_sim = 0.009
+srv          load:    - prompt with length     514, lcp =       3, f_keep = 0.006, f_sim = 0.009
+srv          load:    - prompt with length     465, lcp =       3, f_keep = 0.006, f_sim = 0.009
+srv          load:    - prompt with length     276, lcp =       3, f_keep = 0.011, f_sim = 0.009
+srv          load:    - prompt with length     396, lcp =       3, f_keep = 0.008, f_sim = 0.009
+srv          load:    - prompt with length     241, lcp =       3, f_keep = 0.012, f_sim = 0.009
+srv          load:    - prompt with length     215, lcp =       3, f_keep = 0.014, f_sim = 0.009
+srv          load:    - prompt with length     269, lcp =       3, f_keep = 0.011, f_sim = 0.009
+srv          load:    - prompt with length     470, lcp =       3, f_keep = 0.006, f_sim = 0.009
+srv          load:    - prompt with length     318, lcp =       3, f_keep = 0.009, f_sim = 0.009
+srv          load:    - prompt with length     305, lcp =       3, f_keep = 0.010, f_sim = 0.009
+srv          load:    - prompt with length     472, lcp =       3, f_keep = 0.006, f_sim = 0.009
+srv          load:    - prompt with length     267, lcp =       3, f_keep = 0.011, f_sim = 0.009
+srv          load:    - prompt with length     487, lcp =     114, f_keep = 0.234, f_sim = 0.345
+srv          load:    - prompt with length     521, lcp =     114, f_keep = 0.219, f_sim = 0.345
+srv          load:    - prompt with length     591, lcp =     114, f_keep = 0.193, f_sim = 0.345
+srv          load:    - prompt with length     528, lcp =     114, f_keep = 0.216, f_sim = 0.345
+srv          load:    - prompt with length     555, lcp =     114, f_keep = 0.205, f_sim = 0.345
+srv          load:    - prompt with length     515, lcp =     114, f_keep = 0.221, f_sim = 0.345
+srv          load:    - prompt with length     628, lcp =     114, f_keep = 0.182, f_sim = 0.345
+srv          load:    - prompt with length     508, lcp =     114, f_keep = 0.224, f_sim = 0.345
+srv          load:    - prompt with length     369, lcp =     114, f_keep = 0.309, f_sim = 0.345
+srv          load:    - prompt with length     549, lcp =     114, f_keep = 0.208, f_sim = 0.345
+srv          load:    - prompt with length     468, lcp =     114, f_keep = 0.244, f_sim = 0.345
+srv          load:    - prompt with length     507, lcp =     114, f_keep = 0.225, f_sim = 0.345
+srv          load:    - prompt with length     532, lcp =     114, f_keep = 0.214, f_sim = 0.345
+srv          load:    - prompt with length     635, lcp =     114, f_keep = 0.180, f_sim = 0.345
+srv          load:    - prompt with length     487, lcp =     114, f_keep = 0.234, f_sim = 0.345
+srv          load:    - prompt with length     484, lcp =     114, f_keep = 0.236, f_sim = 0.345
+srv          load:    - prompt with length     353, lcp =     114, f_keep = 0.323, f_sim = 0.345
+srv          load:    - prompt with length     509, lcp =     114, f_keep = 0.224, f_sim = 0.345
+srv          load:    - prompt with length     464, lcp =     114, f_keep = 0.246, f_sim = 0.345
+srv          load:    - prompt with length     760, lcp =     114, f_keep = 0.150, f_sim = 0.345
+srv          load:    - prompt with length     516, lcp =     114, f_keep = 0.221, f_sim = 0.345
+srv          load:    - prompt with length     550, lcp =     114, f_keep = 0.207, f_sim = 0.345
+srv          load:    - prompt with length     455, lcp =     114, f_keep = 0.251, f_sim = 0.345
+srv          load:    - prompt with length     386, lcp =     114, f_keep = 0.295, f_sim = 0.345
+srv          load:    - prompt with length     625, lcp =     114, f_keep = 0.182, f_sim = 0.345
+srv          load:    - prompt with length     470, lcp =     114, f_keep = 0.243, f_sim = 0.345
+srv          load:    - prompt with length     464, lcp =     114, f_keep = 0.246, f_sim = 0.345
+srv          load:    - prompt with length     584, lcp =     114, f_keep = 0.195, f_sim = 0.345
+srv          load:    - prompt with length     412, lcp =     114, f_keep = 0.277, f_sim = 0.345
+srv          load:    - prompt with length     568, lcp =     114, f_keep = 0.201, f_sim = 0.345
+srv          load:    - prompt with length     494, lcp =     114, f_keep = 0.231, f_sim = 0.345
+srv          load:    - prompt with length     543, lcp =     114, f_keep = 0.210, f_sim = 0.345
+srv          load:    - prompt with length     416, lcp =     114, f_keep = 0.274, f_sim = 0.345
+srv          load:    - prompt with length     458, lcp =     114, f_keep = 0.249, f_sim = 0.345
+srv          load:    - prompt with length     421, lcp =     114, f_keep = 0.271, f_sim = 0.345
+srv          load:    - prompt with length     316, lcp =     114, f_keep = 0.361, f_sim = 0.345
+srv          load:    - prompt with length     418, lcp =     114, f_keep = 0.273, f_sim = 0.345
+srv          load:    - prompt with length     457, lcp =     114, f_keep = 0.249, f_sim = 0.345
+srv          load:    - prompt with length     568, lcp =     114, f_keep = 0.201, f_sim = 0.345
+srv          load:    - prompt with length     431, lcp =     114, f_keep = 0.265, f_sim = 0.345
+srv          load:    - prompt with length     678, lcp =     114, f_keep = 0.168, f_sim = 0.345
+srv          load:    - prompt with length     408, lcp =     114, f_keep = 0.279, f_sim = 0.345
+srv          load:    - prompt with length     585, lcp =     114, f_keep = 0.195, f_sim = 0.345
+srv          load:    - prompt with length     499, lcp =     114, f_keep = 0.228, f_sim = 0.345
+srv          load:    - prompt with length     552, lcp =     114, f_keep = 0.207, f_sim = 0.345
+srv          load:    - prompt with length     395, lcp =     114, f_keep = 0.289, f_sim = 0.345
+srv          load:    - prompt with length     704, lcp =     114, f_keep = 0.162, f_sim = 0.345
+srv          load:    - prompt with length     402, lcp =     114, f_keep = 0.284, f_sim = 0.345
+srv          load:    - prompt with length     538, lcp =     114, f_keep = 0.212, f_sim = 0.345
+srv          load:    - prompt with length     374, lcp =     114, f_keep = 0.305, f_sim = 0.345
+srv          load:    - prompt with length     468, lcp =     114, f_keep = 0.244, f_sim = 0.345
+srv          load:    - prompt with length     513, lcp =     114, f_keep = 0.222, f_sim = 0.345
+srv          load:    - prompt with length     598, lcp =     114, f_keep = 0.191, f_sim = 0.345
+srv          load:    - prompt with length     668, lcp =     114, f_keep = 0.171, f_sim = 0.345
+srv          load:    - prompt with length     557, lcp =     114, f_keep = 0.205, f_sim = 0.345
+srv          load:    - prompt with length     474, lcp =     114, f_keep = 0.241, f_sim = 0.345
+srv          load:    - prompt with length     483, lcp =     114, f_keep = 0.236, f_sim = 0.345
+srv          load:    - prompt with length     507, lcp =     114, f_keep = 0.225, f_sim = 0.345
+srv          load:    - prompt with length     474, lcp =     114, f_keep = 0.241, f_sim = 0.345
+srv          load:    - prompt with length     465, lcp =     114, f_keep = 0.245, f_sim = 0.345
+srv          load:    - prompt with length     420, lcp =     114, f_keep = 0.271, f_sim = 0.345
+srv          load:    - prompt with length     361, lcp =     114, f_keep = 0.316, f_sim = 0.345
+srv          load:    - prompt with length     456, lcp =     114, f_keep = 0.250, f_sim = 0.345
+srv          load:    - prompt with length     450, lcp =     114, f_keep = 0.253, f_sim = 0.345
+srv          load:    - prompt with length     529, lcp =     114, f_keep = 0.216, f_sim = 0.345
+srv          load:    - prompt with length     411, lcp =     114, f_keep = 0.277, f_sim = 0.345
+srv          load:    - prompt with length     415, lcp =     114, f_keep = 0.275, f_sim = 0.345
+srv          load:    - prompt with length     492, lcp =     114, f_keep = 0.232, f_sim = 0.345
+srv          load:    - prompt with length     570, lcp =     114, f_keep = 0.200, f_sim = 0.345
+srv          load:    - prompt with length     373, lcp =     114, f_keep = 0.306, f_sim = 0.345
+srv          load:    - prompt with length     569, lcp =     114, f_keep = 0.200, f_sim = 0.345
+srv          load:    - prompt with length     478, lcp =     114, f_keep = 0.238, f_sim = 0.345
+srv          load:    - prompt with length     499, lcp =     114, f_keep = 0.228, f_sim = 0.345
+srv          load:    - prompt with length     360, lcp =     114, f_keep = 0.317, f_sim = 0.345
+srv          load:    - prompt with length     703, lcp =     114, f_keep = 0.162, f_sim = 0.345
+srv          load:    - prompt with length     383, lcp =     114, f_keep = 0.298, f_sim = 0.345
+srv          load:    - prompt with length     368, lcp =     114, f_keep = 0.310, f_sim = 0.345
+srv          load:    - prompt with length     494, lcp =     114, f_keep = 0.231, f_sim = 0.345
+srv          load:    - prompt with length     462, lcp =     114, f_keep = 0.247, f_sim = 0.345
+srv          load:    - prompt with length     577, lcp =     114, f_keep = 0.198, f_sim = 0.345
+srv          load:    - prompt with length     352, lcp =     114, f_keep = 0.324, f_sim = 0.345
+srv          load:    - prompt with length     494, lcp =     114, f_keep = 0.231, f_sim = 0.345
+srv          load:    - prompt with length     503, lcp =     114, f_keep = 0.227, f_sim = 0.345
+srv          load:    - prompt with length     451, lcp =     114, f_keep = 0.253, f_sim = 0.345
+srv          load:    - prompt with length     477, lcp =     114, f_keep = 0.239, f_sim = 0.345
+srv          load:    - prompt with length     316, lcp =     114, f_keep = 0.361, f_sim = 0.345
+srv          load:    - prompt with length     379, lcp =       3, f_keep = 0.008, f_sim = 0.009
+srv          load:    - prompt with length     394, lcp =     114, f_keep = 0.289, f_sim = 0.345
+srv          load:    - prompt with length     605, lcp =     114, f_keep = 0.188, f_sim = 0.345
+srv          load:    - prompt with length     450, lcp =     114, f_keep = 0.253, f_sim = 0.345
+srv          load:    - prompt with length     419, lcp =     114, f_keep = 0.272, f_sim = 0.345
+srv          load:    - prompt with length     447, lcp =     115, f_keep = 0.257, f_sim = 0.348
+srv          load:    - prompt with length     352, lcp =     114, f_keep = 0.324, f_sim = 0.345
+srv          load:    - prompt with length     420, lcp =     114, f_keep = 0.271, f_sim = 0.345
+srv          load:    - prompt with length     403, lcp =     114, f_keep = 0.283, f_sim = 0.345
+srv          load:    - prompt with length     567, lcp =     114, f_keep = 0.201, f_sim = 0.345
+srv          load:    - prompt with length     533, lcp =     114, f_keep = 0.214, f_sim = 0.345
+srv          load:    - prompt with length     375, lcp =     114, f_keep = 0.304, f_sim = 0.345
+srv          load:    - prompt with length     576, lcp =     114, f_keep = 0.198, f_sim = 0.345
+srv          load:    - prompt with length     524, lcp =     114, f_keep = 0.218, f_sim = 0.345
+srv          load:    - prompt with length     498, lcp =     114, f_keep = 0.229, f_sim = 0.345
+srv          load:    - prompt with length     491, lcp =     114, f_keep = 0.232, f_sim = 0.345
+srv          load:    - prompt with length     440, lcp =     114, f_keep = 0.259, f_sim = 0.345
+srv          load:    - prompt with length     339, lcp =       3, f_keep = 0.009, f_sim = 0.009
+srv          load:    - prompt with length     336, lcp =     114, f_keep = 0.339, f_sim = 0.345
+srv          load:    - prompt with length     464, lcp =     114, f_keep = 0.246, f_sim = 0.345
+srv          load:    - prompt with length     421, lcp =     114, f_keep = 0.271, f_sim = 0.345
+srv          load:    - prompt with length     403, lcp =       3, f_keep = 0.007, f_sim = 0.009
+srv          load:    - prompt with length     360, lcp =     115, f_keep = 0.319, f_sim = 0.348
+srv          load:    - prompt with length     453, lcp =     114, f_keep = 0.252, f_sim = 0.345
+srv          load:    - prompt with length     465, lcp =     114, f_keep = 0.245, f_sim = 0.345
+srv          load:    - prompt with length     644, lcp =     114, f_keep = 0.177, f_sim = 0.345
+srv          load:    - prompt with length     554, lcp =     114, f_keep = 0.206, f_sim = 0.345
+srv          load:    - prompt with length     794, lcp =     114, f_keep = 0.144, f_sim = 0.345
+srv          load:    - prompt with length     410, lcp =     114, f_keep = 0.278, f_sim = 0.345
+srv          load:    - prompt with length     674, lcp =     114, f_keep = 0.169, f_sim = 0.345
+srv          load:  - found better prompt with f_keep = 0.257, f_sim = 0.348
+srv        update:  - cache state: 169 prompts, 8132.667 MiB (limits: 8192.000 MiB, 4096 tokens, 74889 est)
+srv        update:    - prompt 00000200085C7080:     336 tokens, checkpoints:  0,    36.755 MiB
+srv        update:    - prompt 00000200085C7300:     251 tokens, checkpoints:  0,    27.457 MiB
+srv        update:    - prompt 00000200085C71C0:     247 tokens, checkpoints:  0,    27.019 MiB
+srv        update:    - prompt 00000200085C7260:     388 tokens, checkpoints:  0,    42.443 MiB
+srv        update:    - prompt 000002000C683480:     211 tokens, checkpoints:  0,    23.081 MiB
+srv        update:    - prompt 000002000C683AC0:     377 tokens, checkpoints:  0,    41.239 MiB
+srv        update:    - prompt 000002000C682F80:     294 tokens, checkpoints:  0,    32.160 MiB
+srv        update:    - prompt 000002000C6835C0:     279 tokens, checkpoints:  0,    30.519 MiB
+srv        update:    - prompt 000002000C683A20:     480 tokens, checkpoints:  0,    52.506 MiB
+srv        update:    - prompt 000002000C6833E0:     197 tokens, checkpoints:  0,    21.550 MiB
+srv        update:    - prompt 000002000C683520:     232 tokens, checkpoints:  0,    25.378 MiB
+srv        update:    - prompt 000002000C683840:     448 tokens, checkpoints:  0,    49.006 MiB
+srv        update:    - prompt 000002000C683B60:     410 tokens, checkpoints:  0,    44.849 MiB
+srv        update:    - prompt 000002000C6832A0:     305 tokens, checkpoints:  0,    33.364 MiB
+srv        update:    - prompt 000002000C683200:     324 tokens, checkpoints:  0,    35.442 MiB
+srv        update:    - prompt 000002000C683160:     299 tokens, checkpoints:  0,    32.707 MiB
+srv        update:    - prompt 000002000C683660:     242 tokens, checkpoints:  0,    26.472 MiB
+srv        update:    - prompt 000002000C683700:     238 tokens, checkpoints:  0,    26.035 MiB
+srv        update:    - prompt 000002000C683C00:     263 tokens, checkpoints:  0,    28.769 MiB
+srv        update:    - prompt 000002000C6830C0:     352 tokens, checkpoints:  0,    38.505 MiB
+srv        update:    - prompt 000002000C683340:     492 tokens, checkpoints:  0,    53.819 MiB
+srv        update:    - prompt 000002000C6837A0:     329 tokens, checkpoints:  0,    35.989 MiB
+srv        update:    - prompt 000002000C682D00:     513 tokens, checkpoints:  0,    56.116 MiB
+srv        update:    - prompt 0000020008163A00:     283 tokens, checkpoints:  0,    30.957 MiB
+srv        update:    - prompt 00000200081635A0:     437 tokens, checkpoints:  0,    47.803 MiB
+srv        update:    - prompt 000002000C654370:     359 tokens, checkpoints:  0,    39.270 MiB
+srv        update:    - prompt 000002000C52E670:     347 tokens, checkpoints:  0,    37.958 MiB
+srv        update:    - prompt 000002000C52E350:     277 tokens, checkpoints:  0,    30.301 MiB
+srv        update:    - prompt 000002000C52E3F0:     360 tokens, checkpoints:  0,    39.380 MiB
+srv        update:    - prompt 000002000C52E710:     257 tokens, checkpoints:  0,    28.113 MiB
+srv        update:    - prompt 000002000C52EAD0:     215 tokens, checkpoints:  0,    23.519 MiB
+srv        update:    - prompt 000002000C52ECB0:     328 tokens, checkpoints:  0,    35.879 MiB
+srv        update:    - prompt 000002000C52E490:     267 tokens, checkpoints:  0,    29.207 MiB
+srv        update:    - prompt 000002000C521020:     388 tokens, checkpoints:  0,    42.443 MiB
+srv        update:    - prompt 000002000C52EC10:     323 tokens, checkpoints:  0,    35.332 MiB
+srv        update:    - prompt 000002000C52E210:     578 tokens, checkpoints:  0,    63.226 MiB
+srv        update:    - prompt 000002000C52E7B0:     288 tokens, checkpoints:  0,    31.504 MiB
+srv        update:    - prompt 000002000C52DF90:     455 tokens, checkpoints:  0,    49.772 MiB
+srv        update:    - prompt 000002000C52E030:     505 tokens, checkpoints:  0,    55.241 MiB
+srv        update:    - prompt 000002000C52E170:     311 tokens, checkpoints:  0,    34.020 MiB
+srv        update:    - prompt 000002000C681960:     376 tokens, checkpoints:  0,    41.130 MiB
+srv        update:    - prompt 000002000C681780:     228 tokens, checkpoints:  0,    24.941 MiB
+srv        update:    - prompt 000002000C6811E0:     514 tokens, checkpoints:  0,    56.225 MiB
+srv        update:    - prompt 000002000C681460:     465 tokens, checkpoints:  0,    50.865 MiB
+srv        update:    - prompt 000002000C681BE0:     276 tokens, checkpoints:  0,    30.191 MiB
+srv        update:    - prompt 000002000C681820:     396 tokens, checkpoints:  0,    43.318 MiB
+srv        update:    - prompt 000002000C6813C0:     241 tokens, checkpoints:  0,    26.363 MiB
+srv        update:    - prompt 000002000C681320:     215 tokens, checkpoints:  0,    23.519 MiB
+srv        update:    - prompt 000002000C681500:     269 tokens, checkpoints:  0,    29.426 MiB
+srv        update:    - prompt 000002000C681B40:     470 tokens, checkpoints:  0,    51.412 MiB
+srv        update:    - prompt 000002000C681280:     318 tokens, checkpoints:  0,    34.786 MiB
+srv        update:    - prompt 000002000C681000:     305 tokens, checkpoints:  0,    33.364 MiB
+srv        update:    - prompt 000002000C680F60:     472 tokens, checkpoints:  0,    51.631 MiB
+srv        update:    - prompt 000002000C681A00:     267 tokens, checkpoints:  0,    29.207 MiB
+srv        update:    - prompt 000002000C62FAC0:     487 tokens, checkpoints:  0,    53.272 MiB
+srv        update:    - prompt 000002000C62FB60:     521 tokens, checkpoints:  0,    56.991 MiB
+srv        update:    - prompt 000002000C520230:     591 tokens, checkpoints:  0,    64.648 MiB
+srv        update:    - prompt 000002000C520690:     528 tokens, checkpoints:  0,    57.757 MiB
+srv        update:    - prompt 000002000C5202D0:     555 tokens, checkpoints:  0,    60.710 MiB
+srv        update:    - prompt 000002000C520370:     515 tokens, checkpoints:  0,    56.335 MiB
+srv        update:    - prompt 000002000C5204B0:     628 tokens, checkpoints:  0,    68.695 MiB
+srv        update:    - prompt 000002000C685D20:     508 tokens, checkpoints:  0,    55.569 MiB
+srv        update:    - prompt 000002000C686540:     369 tokens, checkpoints:  0,    40.364 MiB
+srv        update:    - prompt 000002000C6869A0:     549 tokens, checkpoints:  0,    60.054 MiB
+srv        update:    - prompt 000002000C685E60:     468 tokens, checkpoints:  0,    51.194 MiB
+srv        update:    - prompt 000002000C6865E0:     507 tokens, checkpoints:  0,    55.460 MiB
+srv        update:    - prompt 000002000C6862C0:     532 tokens, checkpoints:  0,    58.194 MiB
+srv        update:    - prompt 000002000C685F00:     635 tokens, checkpoints:  0,    69.461 MiB
+srv        update:    - prompt 000002000C686AE0:     487 tokens, checkpoints:  0,    53.272 MiB
+srv        update:    - prompt 000002000C685FA0:     484 tokens, checkpoints:  0,    52.944 MiB
+srv        update:    - prompt 000002000C686B80:     353 tokens, checkpoints:  0,    38.614 MiB
+srv        update:    - prompt 000002000C6860E0:     509 tokens, checkpoints:  0,    55.678 MiB
+srv        update:    - prompt 000002000C6864A0:     464 tokens, checkpoints:  0,    50.756 MiB
+srv        update:    - prompt 000002000C52B630:     760 tokens, checkpoints:  0,    83.134 MiB
+srv        update:    - prompt 000002000C52B770:     516 tokens, checkpoints:  0,    56.444 MiB
+srv        update:    - prompt 000002000C52B810:     550 tokens, checkpoints:  0,    60.163 MiB
+srv        update:    - prompt 0000020008264020:     455 tokens, checkpoints:  0,    49.772 MiB
+srv        update:    - prompt 0000020008263F80:     386 tokens, checkpoints:  0,    42.224 MiB
+srv        update:    - prompt 00000200082640C0:     625 tokens, checkpoints:  0,    68.367 MiB
+srv        update:    - prompt 00000200082643E0:     470 tokens, checkpoints:  0,    51.412 MiB
+srv        update:    - prompt 0000020008264480:     464 tokens, checkpoints:  0,    50.756 MiB
+srv        update:    - prompt 0000020008263BC0:     584 tokens, checkpoints:  0,    63.882 MiB
+srv        update:    - prompt 0000020008264520:     412 tokens, checkpoints:  0,    45.068 MiB
+srv        update:    - prompt 0000020008263EE0:     568 tokens, checkpoints:  0,    62.132 MiB
+srv        update:    - prompt 0000020008263940:     494 tokens, checkpoints:  0,    54.038 MiB
+srv        update:    - prompt 0000020008263A80:     543 tokens, checkpoints:  0,    59.398 MiB
+srv        update:    - prompt 0000020008264160:     416 tokens, checkpoints:  0,    45.505 MiB
+srv        update:    - prompt 000002000C685DC0:     458 tokens, checkpoints:  0,    50.100 MiB
+srv        update:    - prompt 000002000C6838E0:     421 tokens, checkpoints:  0,    46.052 MiB
+srv        update:    - prompt 000002000C682DA0:     316 tokens, checkpoints:  0,    34.567 MiB
+srv        update:    - prompt 000002000C682E40:     418 tokens, checkpoints:  0,    45.724 MiB
+srv        update:    - prompt 000002000C62FDE0:     457 tokens, checkpoints:  0,    49.990 MiB
+srv        update:    - prompt 000002000C62FCA0:     568 tokens, checkpoints:  0,    62.132 MiB
+srv        update:    - prompt 000002000C62F020:     431 tokens, checkpoints:  0,    47.146 MiB
+srv        update:    - prompt 000002000C62FE80:     678 tokens, checkpoints:  0,    74.165 MiB
+srv        update:    - prompt 000002000C62F480:     408 tokens, checkpoints:  0,    44.630 MiB
+srv        update:    - prompt 000002000C62F160:     585 tokens, checkpoints:  0,    63.992 MiB
+srv        update:    - prompt 000002000C62FD40:     499 tokens, checkpoints:  0,    54.585 MiB
+srv        update:    - prompt 000002000C62F200:     552 tokens, checkpoints:  0,    60.382 MiB
+srv        update:    - prompt 000002000C62F7A0:     395 tokens, checkpoints:  0,    43.208 MiB
+srv        update:    - prompt 000002000C658A70:     704 tokens, checkpoints:  0,    77.009 MiB
+srv        update:    - prompt 000002000C659510:     402 tokens, checkpoints:  0,    43.974 MiB
+srv        update:    - prompt 000002000C658C50:     538 tokens, checkpoints:  0,    58.851 MiB
+srv        update:    - prompt 000002000C6586B0:     374 tokens, checkpoints:  0,    40.911 MiB
+srv        update:    - prompt 000002000C658750:     468 tokens, checkpoints:  0,    51.194 MiB
+srv        update:    - prompt 000002000C680CE0:     513 tokens, checkpoints:  0,    56.116 MiB
+srv        update:    - prompt 000002000C6815A0:     598 tokens, checkpoints:  0,    65.414 MiB
+srv        update:    - prompt 000002000C681640:     668 tokens, checkpoints:  0,    73.071 MiB
+srv        update:    - prompt 000002000C5212A0:     557 tokens, checkpoints:  0,    60.929 MiB
+srv        update:    - prompt 000002000C680D80:     474 tokens, checkpoints:  0,    51.850 MiB
+srv        update:    - prompt 000002000C680E20:     483 tokens, checkpoints:  0,    52.834 MiB
+srv        update:    - prompt 000002000C6818C0:     507 tokens, checkpoints:  0,    55.460 MiB
+srv        update:    - prompt 000002000C681AA0:     474 tokens, checkpoints:  0,    51.850 MiB
+srv        update:    - prompt 000002000C680EC0:     465 tokens, checkpoints:  0,    50.865 MiB
+srv        update:    - prompt 000002000C6816E0:     420 tokens, checkpoints:  0,    45.943 MiB
+srv        update:    - prompt 000002000C521340:     361 tokens, checkpoints:  0,    39.489 MiB
+srv        update:    - prompt 000002000C6810A0:     456 tokens, checkpoints:  0,    49.881 MiB
+srv        update:    - prompt 000002000C520EE0:     450 tokens, checkpoints:  0,    49.225 MiB
+srv        update:    - prompt 000002000C686040:     529 tokens, checkpoints:  0,    57.866 MiB
+srv        update:    - prompt 000002000C686720:     411 tokens, checkpoints:  0,    44.958 MiB
+srv        update:    - prompt 000002000C5207D0:     415 tokens, checkpoints:  0,    45.396 MiB
+srv        update:    - prompt 000002000C686180:     492 tokens, checkpoints:  0,    53.819 MiB
+srv        update:    - prompt 000002000C520730:     570 tokens, checkpoints:  0,    62.351 MiB
+srv        update:    - prompt 000002000C686220:     373 tokens, checkpoints:  0,    40.802 MiB
+srv        update:    - prompt 000002000C5205F0:     569 tokens, checkpoints:  0,    62.242 MiB
+srv        update:    - prompt 000002000C686400:     478 tokens, checkpoints:  0,    52.287 MiB
+srv        update:    - prompt 000002000C686A40:     499 tokens, checkpoints:  0,    54.585 MiB
+srv        update:    - prompt 000002000C62EF80:     360 tokens, checkpoints:  0,    39.380 MiB
+srv        update:    - prompt 000002000C62F520:     703 tokens, checkpoints:  0,    76.899 MiB
+srv        update:    - prompt 000002000C62F0C0:     383 tokens, checkpoints:  0,    41.896 MiB
+srv        update:    - prompt 000002000C62F340:     368 tokens, checkpoints:  0,    40.255 MiB
+srv        update:    - prompt 000002000C62F3E0:     494 tokens, checkpoints:  0,    54.038 MiB
+srv        update:    - prompt 000002000C62F5C0:     462 tokens, checkpoints:  0,    50.537 MiB
+srv        update:    - prompt 000002000C62EAB0:     577 tokens, checkpoints:  0,    63.117 MiB
+srv        update:    - prompt 000002000C65BA70:     352 tokens, checkpoints:  0,    38.505 MiB
+srv        update:    - prompt 000002000C65B930:     494 tokens, checkpoints:  0,    54.038 MiB
+srv        update:    - prompt 000002000C65B7F0:     503 tokens, checkpoints:  0,    55.022 MiB
+srv        update:    - prompt 000002000C65B890:     451 tokens, checkpoints:  0,    49.334 MiB
+srv        update:    - prompt 000002000C65B9D0:     477 tokens, checkpoints:  0,    52.178 MiB
+srv        update:    - prompt 000002000C66BB40:     316 tokens, checkpoints:  0,    34.567 MiB
+srv        update:    - prompt 000002000C66C720:     379 tokens, checkpoints:  0,    41.458 MiB
+srv        update:    - prompt 000002000C66C680:     394 tokens, checkpoints:  0,    43.099 MiB
+srv        update:    - prompt 000002000C66BBE0:     605 tokens, checkpoints:  0,    66.179 MiB
+srv        update:    - prompt 000002000C66B820:     450 tokens, checkpoints:  0,    49.225 MiB
+srv        update:    - prompt 000002000C66C0E0:     419 tokens, checkpoints:  0,    45.834 MiB
+srv        update:    - prompt 000002000C6867C0:     352 tokens, checkpoints:  0,    38.505 MiB
+srv        update:    - prompt 000002000C62F980:     420 tokens, checkpoints:  0,    45.943 MiB
+srv        update:    - prompt 000002000C62F2A0:     403 tokens, checkpoints:  0,    44.083 MiB
+srv        update:    - prompt 000002000C62F840:     567 tokens, checkpoints:  0,    62.023 MiB
+srv        update:    - prompt 000002000C532BB0:     533 tokens, checkpoints:  0,    58.304 MiB
+srv        update:    - prompt 000002000C532930:     375 tokens, checkpoints:  0,    41.021 MiB
+srv        update:    - prompt 000002000C532750:     576 tokens, checkpoints:  0,    63.007 MiB
+srv        update:    - prompt 000002000C532890:     524 tokens, checkpoints:  0,    57.319 MiB
+srv        update:    - prompt 000002000C5324D0:     498 tokens, checkpoints:  0,    54.475 MiB
+srv        update:    - prompt 000002000C658ED0:     491 tokens, checkpoints:  0,    53.709 MiB
+srv        update:    - prompt 000002000C658930:     440 tokens, checkpoints:  0,    48.131 MiB
+srv        update:    - prompt 000002000C6587F0:     339 tokens, checkpoints:  0,    37.083 MiB
+srv        update:    - prompt 000002000C658B10:     336 tokens, checkpoints:  0,    36.755 MiB
+srv        update:    - prompt 000002000C6589D0:     464 tokens, checkpoints:  0,    50.756 MiB
+srv        update:    - prompt 000002000C658BB0:     421 tokens, checkpoints:  0,    46.052 MiB
+srv        update:    - prompt 000002000C658CF0:     403 tokens, checkpoints:  0,    44.083 MiB
+srv        update:    - prompt 000002000C6591F0:     360 tokens, checkpoints:  0,    39.380 MiB
+srv        update:    - prompt 0000020060BA07D0:     453 tokens, checkpoints:  0,    49.553 MiB
+srv        update:    - prompt 0000020060BA0190:     465 tokens, checkpoints:  0,    50.865 MiB
+srv        update:    - prompt 0000020060BA0230:     644 tokens, checkpoints:  0,    70.446 MiB
+srv        update:    - prompt 000002000C659470:     554 tokens, checkpoints:  0,    60.601 MiB
+srv        update:    - prompt 000002000C658D90:     794 tokens, checkpoints:  0,    86.854 MiB
+srv        update:    - prompt 000002000C658610:     410 tokens, checkpoints:  0,    44.849 MiB
+srv        update:    - prompt 000002000C658E30:     674 tokens, checkpoints:  0,    73.727 MiB
+srv  get_availabl: prompt cache update took 3419.17 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> ?top-p -> ?min-p -> ?xtc -> temp-ext -> greedy 
+slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 20, top_p = 1.000, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+slot launch_slot_: id  0 | task 56655 | processing task, is_child = 0
+slot   operator(): id  0 | task 56655 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 330
+slot   operator(): id  0 | task 56655 | cached n_tokens = 115, memory_seq_rm [115, end)
+slot init_sampler: id  0 | task 56655 | init sampler, took 0.06 ms, tokens: text = 330, total = 330
+slot print_timing: id  0 | task 56655 | n_gen =    100, tg =  13.87 t/s, tg_3s =  14.01 t/s

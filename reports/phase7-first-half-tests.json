@@ -1,0 +1,10 @@
+{
+  "code_sha256": {
+    "fair_math\\audit_held_out.py": "ccd35bb730e6302b4864977d63e53f205d5a2ac6c851f22a0078b4d00a5d6da3",
+    "fair_math\\resume_held_out.py": "3a40fd1766d340622a4696d408755c63954449f7a12f518c0049df88839811a9",
+    "tests\\test_phase7_resume.py": "875795055ad97c8ec9e8f88690dd2bf0e683be8eaf7c529234865a0577ee5698"
+  },
+  "scope": "Phase 7 tests; preceding full suite passed 71 tests",
+  "successful": true,
+  "tests_run": 8
+}

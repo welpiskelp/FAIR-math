@@ -1,0 +1,22 @@
+{
+  "code_sha256": {
+    "detector.py": "b7f70c274dd9115125b6673261d1961598022109f2f4fb1f58e7233faabf8847",
+    "evaluation.py": "da90b455bdbc3cec262a9bd989d7abff5b8ceb0b26489d8c56f57e1f29d7f10f",
+    "inference.py": "929296c3521367d1fbfcb08de85cd7ccd88499deaf39217dd1debe8fb86bb278",
+    "policy.py": "50f54e7d41e6cff623310b03b7e9af2c3033de9501ccc02b5e719977963dd484",
+    "prompts.py": "60a96cabbbe66fa92d7b02b67541a6a63e7d119c0afb48e96a588e0a0ef893c6",
+    "run_baselines.py": "9cdc2c67f863d0eb29d3a4b816aa525d41097d91255ef24cacc29363b6e0ada9",
+    "run_recovery.py": "5df92379cfce5ff6cb89ce1fc1bd41432ce3147848473957bc92ded8d1fed0ac",
+    "validation.py": "a2b3ad5df9113fbc4f7f27266ab0358a0f776e1bc8091239b0fde932c46f5a87",
+    "verification.py": "1f34c401293cc0922b0d9927ea5cb66b260a03674d3d2f20dd5e5dcac4b39da6"
+  },
+  "config_sha256": "0d5c34660366af8ee9f3f0864972d65fd95d6a8a0c5ddcd97198766a16cbce76",
+  "per_type": 2,
+  "planned_runs": 24,
+  "selected_corruption_ids": [
+    "gsm8k-train-00409-arithmetic-v1",
+    "gsm8k-train-00667-arithmetic-v1",
+    "gsm8k-train-01070-unit_conversion-v1",
+    "gsm8k-train-05370-unit_conversion-v1"
+  ]
+}

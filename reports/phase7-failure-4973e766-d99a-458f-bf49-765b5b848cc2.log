@@ -1,0 +1,56 @@
+slot   operator(): id  0 | task 520 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 264
+slot   operator(): id  0 | task 520 | cached n_tokens = 114, memory_seq_rm [114, end)
+slot init_sampler: id  0 | task 520 | init sampler, took 0.04 ms, tokens: text = 264, total = 264
+slot print_timing: id  0 | task 520 | prompt eval time =     794.72 ms /   150 tokens (    5.30 ms per token,   188.75 tokens per second)
+slot print_timing: id  0 | task 520 |        eval time =    5273.12 ms /    74 tokens (   72.23 ms per token,    13.84 tokens per second)
+slot print_timing: id  0 | task 520 |       total time =    6067.84 ms /   224 tokens
+slot print_timing: id  0 | task 520 |    graphs reused =        586
+slot print_timing: id  0 | task 520 |   graph reallocs =          0    /     0        (same size) / (changed size)
+slot      release: id  0 | task 520 | stop processing: n_tokens = 337, truncated = 0
+srv  update_slots: all slots are idle
+[GIN] 2026/12/04 - 13:47:27 | 200 |    6.23s |       127.0.0.1 | POST     "/api/chat"
+srv  server_strea: conv_id= (empty=1)
+slot get_availabl: id  0 | task -1 |  - checking sim = 0.380 (114/300) > 0.100
+slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.380 (> 0.100 thold), f_keep = 0.338
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 337, total state size = 36.864 MiB (draft: 0.000 MiB)
+srv          load:  - looking for better prompt, base f_keep = 0.338, f_sim = 0.380
+srv          load:    - prompt with length     492, lcp =     114, f_keep = 0.232, f_sim = 0.380
+srv          load:    - prompt with length     570, lcp =     114, f_keep = 0.200, f_sim = 0.380
+srv          load:    - prompt with length     337, lcp =     114, f_keep = 0.338, f_sim = 0.380
+srv        update:  - cache state: 3 prompts, 153.034 MiB (limits: 8192.000 MiB, 4096 tokens, 74889 est)
+srv        update:    - prompt 000001968832D970:     492 tokens, checkpoints:  0,    53.819 MiB
+srv        update:    - prompt 000001968832BC10:     570 tokens, checkpoints:  0,    62.351 MiB
+srv        update:    - prompt 000001968832D330:     337 tokens, checkpoints:  0,    36.864 MiB
+srv  get_availabl: prompt cache update took 66.76 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> ?top-p -> ?min-p -> ?xtc -> temp-ext -> greedy 
+slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 20, top_p = 1.000, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+slot launch_slot_: id  0 | task 595 | processing task, is_child = 0
+slot   operator(): id  0 | task 595 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 300
+slot   operator(): id  0 | task 595 | cached n_tokens = 114, memory_seq_rm [114, end)
+slot init_sampler: id  0 | task 595 | init sampler, took 0.05 ms, tokens: text = 300, total = 300
+CUDA error: out of memory
+  current device: 0, in function ggml_cuda_kernel_launch at C:\a\ollama\ollama\build\llama-server-cuda_v13\_deps\llama_cpp-src\ggml\src\ggml-cuda\common.cuh:1452
+  cudaGetLastError()
+C:\a\ollama\ollama\build\llama-server-cuda_v13\_deps\llama_cpp-src\ggml\src\ggml-cuda\ggml-cuda.cu:112: CUDA error
+time=2026-12-04T13:47:47.780+05:30 level=WARN source=sched.go:1702 msg="runtime OOM detected; expiring loaded models to clear memory before next request" model=C:\Users\HP\.ollama\models\blobs\sha256-3d0b790534fe4b79525fc3692950408dca41171676ed7e21db57af5c65ef6ab6 error="an error was encountered while running the model: CUDA error: out of memory\nCUDA error"
+[GIN] 2026/12/04 - 13:47:47 | 500 |   16.85s |       127.0.0.1 | POST     "/api/chat"
+time=2026-12-04T13:47:47.855+05:30 level=ERROR source=llama_server.go:1122 msg="llama-server terminated" error="exit status 0xc0000409" exit.code=3221226505 exit.hex=0xc0000409 exit.ntstatus="The system detected an overrun of a stack-based buffer in this application. This overrun could potentially allow a malicious user to gain control of this application."
+time=2026-12-04T13:47:51.853+05:30 level=INFO source=sched.go:1180 msg="disabling mmap for llama-server load by default" model=C:\Users\HP\.ollama\models\blobs\sha256-3d0b790534fe4b79525fc3692950408dca41171676ed7e21db57af5c65ef6ab6 reason=windows_cuda
+time=2026-12-04T13:47:51.854+05:30 level=INFO source=server.go:108 msg="using llama-server for model" model=C:\Users\HP\.ollama\models\blobs\sha256-3d0b790534fe4b79525fc3692950408dca41171676ed7e21db57af5c65ef6ab6
+time=2026-12-04T13:47:51.868+05:30 level=INFO source=llama_server.go:494 msg="starting llama-server" cmd="C:\\Users\\HP\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model C:\\Users\\HP\\.ollama\\models\\blobs\\sha256-3d0b790534fe4b79525fc3692950408dca41171676ed7e21db57af5c65ef6ab6 --port 56815 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4"
+time=2026-12-04T13:47:51.876+05:30 level=INFO source=sched.go:656 msg="system memory" total="7.3 GiB" free="689.7 MiB" free_swap="8.4 GiB"
+time=2026-12-04T13:47:51.876+05:30 level=INFO source=sched.go:663 msg="gpu memory" id=0 library=CUDA available="2.8 GiB" free="3.2 GiB" minimum="457.0 MiB" overhead="0 B"
+time=2026-12-04T13:47:51.876+05:30 level=INFO source=llama_server.go:1147 msg="loading model via llama-server" model=C:\Users\HP\.ollama\models\blobs\sha256-3d0b790534fe4b79525fc3692950408dca41171676ed7e21db57af5c65ef6ab6
+time=2026-12-04T13:47:51.876+05:30 level=INFO source=llama_server.go:1400 msg="waiting for llama-server to start responding"
+time=2026-12-04T13:47:51.882+05:30 level=INFO source=llama_server.go:1455 msg="waiting for llama-server to become available" status="llm server error"
+srv  llama_server: initializing ...
+load_backend: loaded CPU backend from C:\Users\HP\AppData\Local\Programs\Ollama\lib\ollama\ggml-cpu-haswell.dll
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 4095 MiB):
+  Device 0: NVIDIA GeForce GTX 1650, compute capability 7.5, VMM: yes, VRAM: 4095 MiB
+The following devices will have suboptimal performance due to a lack of tensor cores:
+  Device 0: NVIDIA GeForce GTX 1650

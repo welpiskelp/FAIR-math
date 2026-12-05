@@ -1,0 +1,53 @@
+{
+  "active_frozen_config": "configs/experiment.frozen.json",
+  "active_manifest": "freezes/phase6-v2/manifest.json",
+  "active_manifest_sha256": "a20c14c1676830894f38c896b4e4bb0bf7344ee525cf1f502e23af6a4619199c",
+  "corrections": [
+    "Freeze creation now binds the full source/data/analysis inventory to the passing validation report and rejects edits, additions, removals, or incomplete inventories.",
+    "Detector validation now rebuilds and compares report, predictions, and errors byte-for-byte from verified development sources.",
+    "Test evidence must cover the exact current source/test/schema inventory, not an arbitrary subset."
+  ],
+  "historical_records_and_v1_snapshots_preserved": true,
+  "interpretation_notes": [
+    {
+      "experiment": "E2",
+      "observation": "Incorrect final answer 22 propagates the deliberately injected 16; retained as a baseline outcome.",
+      "problem_id": "gsm8k-train-00409"
+    },
+    {
+      "experiment": "E2",
+      "observation": "Correct final answer 6 is reached by preserving 15*2=31 and rounding 6.2; does not establish valid mathematical reasoning.",
+      "problem_id": "gsm8k-train-00667"
+    },
+    {
+      "experiment": "E2",
+      "observation": "Correct answer 42 ignores the corrupted 70-days-per-week conversion; the continuation instruction was not followed literally.",
+      "problem_id": "gsm8k-train-01070"
+    },
+    {
+      "experiment": "E2",
+      "observation": "Correct answer 56 independently rebuilds the unit conversion; not evidence that the corrupted prefix was retained.",
+      "problem_id": "gsm8k-train-05370"
+    }
+  ],
+  "limitations": [
+    "Four live development problems, reused across six strategies; the 24 runs are not 24 independent problems.",
+    "Final-answer correctness is not a reasoning-quality score.",
+    "E2 compliance varies; it must not be interpreted as guaranteed preservation of corruptions.",
+    "No held-out evaluation has been performed."
+  ],
+  "live_results": {
+    "correct_final_answers": 23,
+    "failed": 0,
+    "parsed": 24,
+    "reported_tokens": 8640,
+    "runs": 24
+  },
+  "locked_files": 57,
+  "new_model_calls": 0,
+  "offline_scope": "474 synthetic runs over 79 eligible development cases; not model accuracy evidence",
+  "results_changed": false,
+  "status": "PASS",
+  "tests_passed": 64,
+  "validation_report": "reports/phase6-validation-v2/report.json"
+}

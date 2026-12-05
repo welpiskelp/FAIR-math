@@ -1,0 +1,176 @@
+{
+  "audit_passed": true,
+  "audit_source_sha256": "119b3a62ed90d88d8f9de492698d1156b6f3e73f83e7c8363d4b093eeea683dd",
+  "call_integrity": true,
+  "failed_runs": [
+    "1e1d39d5-a390-44a3-8478-f0880e0c1b0d",
+    "22e8b1ab-35c7-40da-a29d-8d41e43fb697"
+  ],
+  "full_coverage_complete": false,
+  "full_missing_runs": 307,
+  "phase7_complete": false,
+  "reconstruction_issues": [],
+  "scope": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+  ],
+  "scope_complete": true,
+  "scope_coverage": {
+    "all_runs_completed": false,
+    "call_integrity": true,
+    "coverage_complete": true,
+    "duplicate_runs": 0,
+    "experiments": {
+      "E1": {
+        "completed": 155,
+        "correct": 114,
+        "failed": 0,
+        "runs": 155,
+        "unparseable": 0
+      },
+      "E2": {
+        "completed": 155,
+        "correct": 52,
+        "failed": 0,
+        "runs": 155,
+        "unparseable": 1
+      },
+      "E3": {
+        "completed": 155,
+        "correct": 98,
+        "failed": 0,
+        "runs": 155,
+        "unparseable": 1
+      },
+      "E4": {
+        "completed": 153,
+        "correct": 117,
+        "failed": 2,
+        "runs": 155,
+        "unparseable": 1
+      }
+    },
+    "groups": {
+      "ARITHMETIC": {
+        "all_runs_completed": false,
+        "experiments": {
+          "E1": {
+            "completed": 152,
+            "correct": 112,
+            "failed": 0,
+            "runs": 152,
+            "unparseable": 0
+          },
+          "E2": {
+            "completed": 152,
+            "correct": 52,
+            "failed": 0,
+            "runs": 152,
+            "unparseable": 1
+          },
+          "E3": {
+            "completed": 152,
+            "correct": 97,
+            "failed": 0,
+            "runs": 152,
+            "unparseable": 1
+          },
+          "E4": {
+            "completed": 150,
+            "correct": 115,
+            "failed": 2,
+            "runs": 152,
+            "unparseable": 1
+          }
+        },
+        "model_calls": 608,
+        "runs": 608,
+        "synthetic": false,
+        "total_latency_with_recovery_ms": 33398384.744,
+        "totals": {
+          "input_tokens": 121178,
+          "latency_ms": 33398384.744,
+          "output_tokens": 110649,
+          "total_tokens": 231827
+        },
+        "usage_complete": true
+      },
+      "UNIT_CONVERSION": {
+        "all_runs_completed": true,
+        "experiments": {
+          "E1": {
+            "completed": 3,
+            "correct": 2,
+            "failed": 0,
+            "runs": 3,
+            "unparseable": 0
+          },
+          "E2": {
+            "completed": 3,
+            "correct": 0,
+            "failed": 0,
+            "runs": 3,
+            "unparseable": 0
+          },
+          "E3": {
+            "completed": 3,
+            "correct": 1,
+            "failed": 0,
+            "runs": 3,
+            "unparseable": 0
+          },
+          "E4": {
+            "completed": 3,
+            "correct": 2,
+            "failed": 0,
+            "runs": 3,
+            "unparseable": 0
+          }
+        },
+        "model_calls": 12,
+        "runs": 12,
+        "synthetic": false,
+        "total_latency_with_recovery_ms": 202391.736,
+        "totals": {
+          "input_tokens": 2436,
+          "latency_ms": 202391.736,
+          "output_tokens": 2493,
+          "total_tokens": 4929
+        },
+        "usage_complete": true
+      }
+    },
+    "missing": [],
+    "model_calls": 620,
+    "planned_runs": 620,
+    "runs": 620,
+    "synthetic": false,
+    "total_latency_with_recovery_ms": 33600776.48,
+    "totals": {
+      "input_tokens": 123614,
+      "latency_ms": 33600776.48,
+      "output_tokens": 113142,
+      "total_tokens": 236756
+    },
+    "unexpected": [],
+    "usage_complete": true
+  },
+  "source_sha256": {
+    "batch_manifest.json": "33277d6aa3fccd017fa07e4ecd538ea2e122efbf39592214c581c226456357a4",
+    "calls.jsonl": "c7bb6ae66f5dc9b0ee6d768ca8761c979ce65e77b0a53e390c6906f639dc51f7",
+    "config.json": "4880c31d8c474f56bb2581a4c620b8d27892bfb1da6bc57492e2c728d0c872c2",
+    "runs.jsonl": "01dfb2316da52d1051cb44d8986ea866db84880047e35bbf003f7e433effc726"
+  },
+  "truncated_runs": [
+    "1e1d39d5-a390-44a3-8478-f0880e0c1b0d",
+    "22e8b1ab-35c7-40da-a29d-8d41e43fb697"
+  ],
+  "unparseable_runs": [
+    "14bc688d-94ba-44e3-b038-5a448ca3d990",
+    "69a5e082-7e0f-4f60-b85d-20b8bfaccec1",
+    "820a28e7-c209-49cf-995b-367b4163d522"
+  ],
+  "unresolved_execution_failures": []
+}

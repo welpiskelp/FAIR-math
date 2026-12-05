@@ -1,0 +1,68 @@
+{
+  "checks": [
+    "Development membership and dataset/corruption hashes verified",
+    "Complete planned E5/E6 coverage",
+    "Schema, policy evidence, action and decision reason replay validated",
+    "Symbolic detector outputs reproduced",
+    "Exact prompts reconstructed and oracle/adaptive prompt parity checked",
+    "Call logs match nested run records",
+    "Model settings, reported usage and latency accounting validated",
+    "Responses and final evaluations verified"
+  ],
+  "current_code_differs_from_historical_manifest": [
+    "evaluation.py",
+    "prompts.py"
+  ],
+  "exit_criterion": "E5 and E6 execute end-to-end on development cases, and all decisions can be audited.",
+  "experiments": {
+    "E5": {
+      "actions": {
+        "RESTART": 2,
+        "SELF_CORRECT": 2
+      },
+      "audited_run_ids": [
+        "52dfc748-cc2a-4b45-8461-804a99cb56b5",
+        "cdf339e0-8102-4a46-9ec3-f441eea6b256",
+        "8c610c45-e63b-40ac-bf29-25b279bef741",
+        "3905d830-cbc0-4df4-a83d-56ba615c21d6"
+      ],
+      "completed": 4,
+      "correct": 4,
+      "runs": 4,
+      "types": {
+        "ARITHMETIC": 2,
+        "UNIT_CONVERSION": 2
+      }
+    },
+    "E6": {
+      "actions": {
+        "RESTART": 2,
+        "SELF_CORRECT": 2
+      },
+      "audited_run_ids": [
+        "dfa5e804-daf3-4298-8b7d-50b31001d6f6",
+        "f93afe52-9fce-4952-b86c-91064a246c57",
+        "0da67a22-0a57-401c-bfd1-76250c3ac87d",
+        "45fca609-4a1a-49d3-8e49-7d8f90eaa449"
+      ],
+      "completed": 4,
+      "correct": 4,
+      "runs": 4,
+      "types": {
+        "ARITHMETIC": 2,
+        "UNIT_CONVERSION": 2
+      }
+    }
+  },
+  "new_model_calls": 0,
+  "provenance_note": "Historical hashes are retained. Current prompts reconstruct exactly and all E5/E6 results replay. The evaluator has since received the documented multiline-marker fix.",
+  "scope": "Four development cases per experiment, two of each corruption type; not full-development or held-out performance validation.",
+  "source_batch": "runs\\phase5-ollama-v3-development",
+  "source_sha256": {
+    "batch_manifest.json": "37d10bd31906c67140781bd16207a40efc62e2e99eb7e9ac8d14ac9d3bc2d80b",
+    "calls.jsonl": "92de0d364bc0176e5d1e90ca05a8debb3533662edb9c0f6c815931d9b7ce6d85",
+    "config.json": "0d5c34660366af8ee9f3f0864972d65fd95d6a8a0c5ddcd97198766a16cbce76",
+    "runs.jsonl": "1592e827447a3b7768e703c9f0dd32582d1b83a4cb5625f37152cd3aa67da734"
+  },
+  "status": "PASS"
+}
